@@ -1,0 +1,5432 @@
+{
+ "area": "maroc",
+ "published_at": "2026-12-12T11:52:37Z",
+ "snapshot": "data/snapshots/2026-12-12/1149",
+ "sources": [
+  "guidepharmacies",
+  "lematin",
+  "sahha",
+  "wadifapublic"
+ ],
+ "shifts": [
+  {
+   "pharmacy_id": "agadir-adlouni",
+   "start": "2026-12-12T11:52:00Z",
+   "end": "2026-12-13T09:00:00Z",
+   "kind": "24h",
+   "confidence": "confirmed",
+   "sources": [
+    "lematin",
+    "wadifapublic"
+   ],
+   "start_assumed": false,
+   "end_assumed": true,
+   "source_labels": {
+    "lematin": "Garde 24/24",
+    "wadifapublic": "De garde / Ouverte"
+   },
+   "source_ends": {
+    "lematin": "2026-12-13T09:00:00Z",
+    "wadifapublic": "2026-12-13T09:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "agadir-adouz",
+   "start": "2026-12-12T09:00:00Z",
+   "end": "2026-12-13T09:00:00Z",
+   "kind": "24h",
+   "confidence": "single",
+   "sources": [
+    "lematin"
+   ],
+   "start_assumed": true,
+   "end_assumed": true,
+   "source_labels": {
+    "lematin": "Garde 24/24"
+   },
+   "source_ends": {
+    "lematin": "2026-12-13T09:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "agadir-ait-souss",
+   "start": "2026-12-12T11:52:00Z",
+   "end": "2026-12-13T09:00:00Z",
+   "kind": "24h",
+   "confidence": "confirmed",
+   "sources": [
+    "lematin",
+    "wadifapublic"
+   ],
+   "start_assumed": false,
+   "end_assumed": true,
+   "source_labels": {
+    "lematin": "Garde 24/24",
+    "wadifapublic": "De garde / Ouverte"
+   },
+   "source_ends": {
+    "lematin": "2026-12-13T09:00:00Z",
+    "wadifapublic": "2026-12-13T09:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "agadir-al-mansour-eddahbi",
+   "start": "2026-12-12T11:52:00Z",
+   "end": "2026-12-13T09:00:00Z",
+   "kind": "24h",
+   "confidence": "confirmed",
+   "sources": [
+    "lematin",
+    "wadifapublic"
+   ],
+   "start_assumed": false,
+   "end_assumed": true,
+   "source_labels": {
+    "lematin": "Garde 24/24",
+    "wadifapublic": "De garde / Ouverte"
+   },
+   "source_ends": {
+    "lematin": "2026-12-13T09:00:00Z",
+    "wadifapublic": "2026-12-13T09:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "agadir-al-menzah",
+   "start": "2026-12-12T11:52:00Z",
+   "end": "2026-12-13T09:00:00Z",
+   "kind": "24h",
+   "confidence": "confirmed",
+   "sources": [
+    "lematin",
+    "wadifapublic"
+   ],
+   "start_assumed": false,
+   "end_assumed": true,
+   "source_labels": {
+    "lematin": "Garde 24/24",
+    "wadifapublic": "De garde / Ouverte"
+   },
+   "source_ends": {
+    "lematin": "2026-12-13T09:00:00Z",
+    "wadifapublic": "2026-12-13T09:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "agadir-annasr",
+   "start": "2026-12-12T11:52:00Z",
+   "end": "2026-12-13T09:00:00Z",
+   "kind": "24h",
+   "confidence": "confirmed",
+   "sources": [
+    "lematin",
+    "wadifapublic"
+   ],
+   "start_assumed": false,
+   "end_assumed": true,
+   "source_labels": {
+    "lematin": "Garde 24/24",
+    "wadifapublic": "De garde / Ouverte"
+   },
+   "source_ends": {
+    "lematin": "2026-12-13T09:00:00Z",
+    "wadifapublic": "2026-12-13T09:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "agadir-bensergao",
+   "start": "2026-12-12T11:52:00Z",
+   "end": "2026-12-13T09:00:00Z",
+   "kind": "24h",
+   "confidence": "confirmed",
+   "sources": [
+    "lematin",
+    "wadifapublic"
+   ],
+   "start_assumed": false,
+   "end_assumed": true,
+   "source_labels": {
+    "lematin": "Garde 24/24",
+    "wadifapublic": "De garde / Ouverte"
+   },
+   "source_ends": {
+    "lematin": "2026-12-13T09:00:00Z",
+    "wadifapublic": "2026-12-13T09:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "agadir-bir-anzarane",
+   "start": "2026-12-12T11:52:00Z",
+   "end": "2026-12-13T09:00:00Z",
+   "kind": "24h",
+   "confidence": "single",
+   "sources": [
+    "wadifapublic"
+   ],
+   "start_assumed": false,
+   "end_assumed": true,
+   "source_labels": {
+    "wadifapublic": "De garde / Ouverte"
+   },
+   "source_ends": {
+    "wadifapublic": "2026-12-13T09:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "agadir-chellaoui",
+   "start": "2026-12-12T11:52:00Z",
+   "end": "2026-12-13T09:00:00Z",
+   "kind": "24h",
+   "confidence": "confirmed",
+   "sources": [
+    "lematin",
+    "wadifapublic"
+   ],
+   "start_assumed": false,
+   "end_assumed": true,
+   "source_labels": {
+    "lematin": "Garde 24/24",
+    "wadifapublic": "De garde / Ouverte"
+   },
+   "source_ends": {
+    "lematin": "2026-12-13T09:00:00Z",
+    "wadifapublic": "2026-12-13T09:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "agadir-corail-salam",
+   "start": "2026-12-12T11:52:00Z",
+   "end": "2026-12-13T09:00:00Z",
+   "kind": "24h",
+   "confidence": "confirmed",
+   "sources": [
+    "lematin",
+    "wadifapublic"
+   ],
+   "start_assumed": false,
+   "end_assumed": true,
+   "source_labels": {
+    "lematin": "Garde 24/24",
+    "wadifapublic": "De garde / Ouverte"
+   },
+   "source_ends": {
+    "lematin": "2026-12-13T09:00:00Z",
+    "wadifapublic": "2026-12-13T09:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "agadir-el-wafa",
+   "start": "2026-12-12T09:00:00Z",
+   "end": "2026-12-13T09:00:00Z",
+   "kind": "24h",
+   "confidence": "single",
+   "sources": [
+    "lematin"
+   ],
+   "start_assumed": true,
+   "end_assumed": true,
+   "source_labels": {
+    "lematin": "Garde 24/24"
+   },
+   "source_ends": {
+    "lematin": "2026-12-13T09:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "agadir-erraji",
+   "start": "2026-12-12T11:52:00Z",
+   "end": "2026-12-13T09:00:00Z",
+   "kind": "24h",
+   "confidence": "confirmed",
+   "sources": [
+    "lematin",
+    "wadifapublic"
+   ],
+   "start_assumed": false,
+   "end_assumed": true,
+   "source_labels": {
+    "lematin": "Garde 24/24",
+    "wadifapublic": "De garde / Ouverte"
+   },
+   "source_ends": {
+    "lematin": "2026-12-13T09:00:00Z",
+    "wadifapublic": "2026-12-13T09:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "agadir-iqbal",
+   "start": "2026-12-12T09:00:00Z",
+   "end": "2026-12-13T09:00:00Z",
+   "kind": "24h",
+   "confidence": "single",
+   "sources": [
+    "lematin"
+   ],
+   "start_assumed": true,
+   "end_assumed": true,
+   "source_labels": {
+    "lematin": "Garde 24/24"
+   },
+   "source_ends": {
+    "lematin": "2026-12-13T09:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "agadir-jawhara",
+   "start": "2026-12-12T09:00:00Z",
+   "end": "2026-12-13T09:00:00Z",
+   "kind": "24h",
+   "confidence": "single",
+   "sources": [
+    "lematin"
+   ],
+   "start_assumed": true,
+   "end_assumed": true,
+   "source_labels": {
+    "lematin": "Garde 24/24"
+   },
+   "source_ends": {
+    "lematin": "2026-12-13T09:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "agadir-nouvelle-adrar",
+   "start": "2026-12-12T11:52:00Z",
+   "end": "2026-12-13T09:00:00Z",
+   "kind": "24h",
+   "confidence": "single",
+   "sources": [
+    "wadifapublic"
+   ],
+   "start_assumed": false,
+   "end_assumed": true,
+   "source_labels": {
+    "wadifapublic": "De garde / Ouverte"
+   },
+   "source_ends": {
+    "wadifapublic": "2026-12-13T09:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "agadir-quartier-militaire",
+   "start": "2026-12-12T09:00:00Z",
+   "end": "2026-12-13T09:00:00Z",
+   "kind": "24h",
+   "confidence": "single",
+   "sources": [
+    "lematin"
+   ],
+   "start_assumed": true,
+   "end_assumed": true,
+   "source_labels": {
+    "lematin": "Garde 24/24"
+   },
+   "source_ends": {
+    "lematin": "2026-12-13T09:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "agadir-sante",
+   "start": "2026-12-11T09:00:00Z",
+   "end": "2026-12-12T09:00:00Z",
+   "kind": "24h",
+   "confidence": "single",
+   "sources": [
+    "sahha"
+   ],
+   "start_assumed": false,
+   "end_assumed": false,
+   "source_labels": {
+    "sahha": "24h/24"
+   },
+   "source_ends": {
+    "sahha": "2026-12-12T09:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "agadir-valtur",
+   "start": "2026-12-12T09:00:00Z",
+   "end": "2026-12-13T09:00:00Z",
+   "kind": "24h",
+   "confidence": "single",
+   "sources": [
+    "lematin"
+   ],
+   "start_assumed": true,
+   "end_assumed": true,
+   "source_labels": {
+    "lematin": "Garde 24/24"
+   },
+   "source_ends": {
+    "lematin": "2026-12-13T09:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "ain-aouda-el-guich",
+   "start": "2026-12-12T09:00:00Z",
+   "end": "2026-12-12T23:00:00Z",
+   "kind": "day",
+   "confidence": "single",
+   "sources": [
+    "guidepharmacies"
+   ],
+   "start_assumed": true,
+   "end_assumed": true,
+   "source_labels": {
+    "guidepharmacies": "El Guich Oudaya Guich Loudaya, Témara, Pachalik de Témara, Préfecture de Skhirate-Témara, Rabat-Salé-Kénitra, 10023, Maroc"
+   },
+   "source_ends": {
+    "guidepharmacies": "2026-12-12T23:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "ain-aouda-el-moumen",
+   "start": "2026-12-12T09:00:00Z",
+   "end": "2026-12-13T00:00:00Z",
+   "kind": "day",
+   "confidence": "single",
+   "sources": [
+    "guidepharmacies"
+   ],
+   "start_assumed": false,
+   "end_assumed": false,
+   "source_labels": {
+    "guidepharmacies": "Centre (9h à 00h00)"
+   },
+   "source_ends": {
+    "guidepharmacies": "2026-12-13T00:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "ain-aouda-l-olivier",
+   "start": "2026-12-12T09:00:00Z",
+   "end": "2026-12-13T00:00:00Z",
+   "kind": "day",
+   "confidence": "single",
+   "sources": [
+    "guidepharmacies"
+   ],
+   "start_assumed": false,
+   "end_assumed": false,
+   "source_labels": {
+    "guidepharmacies": "Oulad Mtaâ (9h00 à 00h00)"
+   },
+   "source_ends": {
+    "guidepharmacies": "2026-12-13T00:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "ain-aouda-paix",
+   "start": "2026-12-12T09:00:00Z",
+   "end": "2026-12-13T00:00:00Z",
+   "kind": "day",
+   "confidence": "single",
+   "sources": [
+    "guidepharmacies"
+   ],
+   "start_assumed": false,
+   "end_assumed": false,
+   "source_labels": {
+    "guidepharmacies": "Centre (9h à 00h00)"
+   },
+   "source_ends": {
+    "guidepharmacies": "2026-12-13T00:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "ain-aouda-zamzam",
+   "start": "2026-12-12T09:00:00Z",
+   "end": "2026-12-14T00:00:00Z",
+   "kind": "24h",
+   "confidence": "single",
+   "sources": [
+    "guidepharmacies"
+   ],
+   "start_assumed": true,
+   "end_assumed": false,
+   "source_labels": {
+    "guidepharmacies": "Centre (Al Wifak) (9h à 00h00)"
+   },
+   "source_ends": {
+    "guidepharmacies": "2026-12-14T00:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "ait-melloul-agdal",
+   "start": "2026-12-12T11:52:00Z",
+   "end": "2026-12-13T09:00:00Z",
+   "kind": "24h",
+   "confidence": "single",
+   "sources": [
+    "wadifapublic"
+   ],
+   "start_assumed": false,
+   "end_assumed": true,
+   "source_labels": {
+    "wadifapublic": "De garde / Ouverte"
+   },
+   "source_ends": {
+    "wadifapublic": "2026-12-13T09:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "ait-melloul-ait-oujrar-al-amal",
+   "start": "2026-12-11T21:00:00Z",
+   "end": "2026-12-12T09:00:00Z",
+   "kind": "night",
+   "confidence": "single",
+   "sources": [
+    "sahha"
+   ],
+   "start_assumed": false,
+   "end_assumed": false,
+   "source_labels": {
+    "sahha": "24h/24"
+   },
+   "source_ends": {
+    "sahha": "2026-12-12T09:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "al-hoceima-al-hoceima",
+   "start": "2026-12-12T11:52:00Z",
+   "end": "2026-12-13T09:00:00Z",
+   "kind": "24h",
+   "confidence": "single",
+   "sources": [
+    "wadifapublic"
+   ],
+   "start_assumed": false,
+   "end_assumed": true,
+   "source_labels": {
+    "wadifapublic": "De garde / Ouverte"
+   },
+   "source_ends": {
+    "wadifapublic": "2026-12-13T09:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "al-hoceima-lhopital-provincial",
+   "start": "2026-12-11T09:00:00Z",
+   "end": "2026-12-12T09:00:00Z",
+   "kind": "24h",
+   "confidence": "single",
+   "sources": [
+    "sahha"
+   ],
+   "start_assumed": false,
+   "end_assumed": false,
+   "source_labels": {
+    "sahha": "24h/24"
+   },
+   "source_ends": {
+    "sahha": "2026-12-12T09:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "al-hoceima-mediterraneo",
+   "start": "2026-12-11T09:00:00Z",
+   "end": "2026-12-12T09:00:00Z",
+   "kind": "24h",
+   "confidence": "single",
+   "sources": [
+    "sahha"
+   ],
+   "start_assumed": false,
+   "end_assumed": false,
+   "source_labels": {
+    "sahha": "24h/24"
+   },
+   "source_ends": {
+    "sahha": "2026-12-12T09:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "azrou-al-ihssane",
+   "start": "2026-12-11T09:00:00Z",
+   "end": "2026-12-12T09:00:00Z",
+   "kind": "24h",
+   "confidence": "single",
+   "sources": [
+    "sahha"
+   ],
+   "start_assumed": false,
+   "end_assumed": false,
+   "source_labels": {
+    "sahha": "24h/24"
+   },
+   "source_ends": {
+    "sahha": "2026-12-12T09:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "ben-guerir-nabih-el-ouadi",
+   "start": "2026-12-11T21:00:00Z",
+   "end": "2026-12-12T09:00:00Z",
+   "kind": "night",
+   "confidence": "single",
+   "sources": [
+    "sahha"
+   ],
+   "start_assumed": false,
+   "end_assumed": false,
+   "source_labels": {
+    "sahha": "24h/24"
+   },
+   "source_ends": {
+    "sahha": "2026-12-12T09:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "ben-slimane-chaouia",
+   "start": "2026-12-11T09:00:00Z",
+   "end": "2026-12-12T09:00:00Z",
+   "kind": "24h",
+   "confidence": "single",
+   "sources": [
+    "sahha"
+   ],
+   "start_assumed": false,
+   "end_assumed": false,
+   "source_labels": {
+    "sahha": "24h/24"
+   },
+   "source_ends": {
+    "sahha": "2026-12-12T09:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "ben-slimane-idrissi-alazhar",
+   "start": "2026-12-11T09:00:00Z",
+   "end": "2026-12-12T09:00:00Z",
+   "kind": "24h",
+   "confidence": "single",
+   "sources": [
+    "sahha"
+   ],
+   "start_assumed": false,
+   "end_assumed": false,
+   "source_labels": {
+    "sahha": "24h/24"
+   },
+   "source_ends": {
+    "sahha": "2026-12-12T09:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "beni-mellal-balsam",
+   "start": "2026-12-12T11:52:00Z",
+   "end": "2026-12-13T09:00:00Z",
+   "kind": "24h",
+   "confidence": "single",
+   "sources": [
+    "wadifapublic"
+   ],
+   "start_assumed": false,
+   "end_assumed": true,
+   "source_labels": {
+    "wadifapublic": "De garde / Ouverte"
+   },
+   "source_ends": {
+    "wadifapublic": "2026-12-13T09:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "beni-mellal-cliniques",
+   "start": "2026-12-12T11:52:00Z",
+   "end": "2026-12-13T09:00:00Z",
+   "kind": "24h",
+   "confidence": "single",
+   "sources": [
+    "wadifapublic"
+   ],
+   "start_assumed": false,
+   "end_assumed": true,
+   "source_labels": {
+    "wadifapublic": "De garde / Ouverte"
+   },
+   "source_ends": {
+    "wadifapublic": "2026-12-13T09:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "beni-mellal-elamal",
+   "start": "2026-12-12T11:52:00Z",
+   "end": "2026-12-13T09:00:00Z",
+   "kind": "24h",
+   "confidence": "single",
+   "sources": [
+    "wadifapublic"
+   ],
+   "start_assumed": false,
+   "end_assumed": true,
+   "source_labels": {
+    "wadifapublic": "De garde / Ouverte"
+   },
+   "source_ends": {
+    "wadifapublic": "2026-12-13T09:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "benslimane-hay-el-hassani",
+   "start": "2026-12-12T11:52:00Z",
+   "end": "2026-12-13T09:00:00Z",
+   "kind": "24h",
+   "confidence": "single",
+   "sources": [
+    "wadifapublic"
+   ],
+   "start_assumed": false,
+   "end_assumed": true,
+   "source_labels": {
+    "wadifapublic": "De garde / Ouverte"
+   },
+   "source_ends": {
+    "wadifapublic": "2026-12-13T09:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "berrechid-arssat-chaouia",
+   "start": "2026-12-12T11:52:00Z",
+   "end": "2026-12-13T09:00:00Z",
+   "kind": "24h",
+   "confidence": "single",
+   "sources": [
+    "wadifapublic"
+   ],
+   "start_assumed": false,
+   "end_assumed": true,
+   "source_labels": {
+    "wadifapublic": "De garde / Ouverte"
+   },
+   "source_ends": {
+    "wadifapublic": "2026-12-13T09:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "biougra-al-falah",
+   "start": "2026-12-11T09:00:00Z",
+   "end": "2026-12-12T09:00:00Z",
+   "kind": "24h",
+   "confidence": "single",
+   "sources": [
+    "sahha"
+   ],
+   "start_assumed": false,
+   "end_assumed": false,
+   "source_labels": {
+    "sahha": "24h/24"
+   },
+   "source_ends": {
+    "sahha": "2026-12-12T09:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "boujad-ard-alkhair",
+   "start": "2026-12-12T11:52:00Z",
+   "end": "2026-12-13T09:00:00Z",
+   "kind": "24h",
+   "confidence": "single",
+   "sources": [
+    "wadifapublic"
+   ],
+   "start_assumed": false,
+   "end_assumed": true,
+   "source_labels": {
+    "wadifapublic": "De garde / Ouverte"
+   },
+   "source_ends": {
+    "wadifapublic": "2026-12-13T09:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "casablanca-ad-damane-charam-cheikh",
+   "start": "2026-12-12T09:00:00Z",
+   "end": "2026-12-13T09:00:00Z",
+   "kind": "24h",
+   "confidence": "single",
+   "sources": [
+    "lematin"
+   ],
+   "start_assumed": true,
+   "end_assumed": true,
+   "source_labels": {
+    "lematin": "Garde De Nuit"
+   },
+   "source_ends": {
+    "lematin": "2026-12-13T09:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "casablanca-ahl-al-badr",
+   "start": "2026-12-12T09:00:00Z",
+   "end": "2026-12-13T09:00:00Z",
+   "kind": "24h",
+   "confidence": "single",
+   "sources": [
+    "lematin"
+   ],
+   "start_assumed": true,
+   "end_assumed": true,
+   "source_labels": {
+    "lematin": "Garde De Nuit"
+   },
+   "source_ends": {
+    "lematin": "2026-12-13T09:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "casablanca-al-hakim",
+   "start": "2026-12-12T11:52:00Z",
+   "end": "2026-12-13T09:00:00Z",
+   "kind": "24h",
+   "confidence": "confirmed",
+   "sources": [
+    "lematin",
+    "wadifapublic"
+   ],
+   "start_assumed": false,
+   "end_assumed": true,
+   "source_labels": {
+    "lematin": "Garde 24/24",
+    "wadifapublic": "De garde / Ouverte"
+   },
+   "source_ends": {
+    "lematin": "2026-12-13T09:00:00Z",
+    "wadifapublic": "2026-12-13T09:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "casablanca-al-hikam",
+   "start": "2026-12-12T11:52:00Z",
+   "end": "2026-12-13T09:00:00Z",
+   "kind": "24h",
+   "confidence": "confirmed",
+   "sources": [
+    "lematin",
+    "wadifapublic"
+   ],
+   "start_assumed": false,
+   "end_assumed": true,
+   "source_labels": {
+    "lematin": "Garde 24/24",
+    "wadifapublic": "De garde / Ouverte"
+   },
+   "source_ends": {
+    "lematin": "2026-12-13T09:00:00Z",
+    "wadifapublic": "2026-12-13T09:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "casablanca-albadr",
+   "start": "2026-12-11T09:00:00Z",
+   "end": "2026-12-12T00:00:00Z",
+   "kind": "day",
+   "confidence": "single",
+   "sources": [
+    "sahha"
+   ],
+   "start_assumed": false,
+   "end_assumed": false,
+   "source_labels": {
+    "sahha": "24h/24"
+   },
+   "source_ends": {
+    "sahha": "2026-12-12T00:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "casablanca-bassatine-al-azhar",
+   "start": "2026-12-12T11:52:00Z",
+   "end": "2026-12-13T09:00:00Z",
+   "kind": "24h",
+   "confidence": "confirmed",
+   "sources": [
+    "lematin",
+    "wadifapublic"
+   ],
+   "start_assumed": false,
+   "end_assumed": true,
+   "source_labels": {
+    "lematin": "Garde 24/24",
+    "wadifapublic": "De garde / Ouverte"
+   },
+   "source_ends": {
+    "lematin": "2026-12-13T09:00:00Z",
+    "wadifapublic": "2026-12-13T09:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "casablanca-bechar-el-kheir",
+   "start": "2026-12-12T09:00:00Z",
+   "end": "2026-12-13T09:00:00Z",
+   "kind": "24h",
+   "confidence": "single",
+   "sources": [
+    "lematin"
+   ],
+   "start_assumed": true,
+   "end_assumed": true,
+   "source_labels": {
+    "lematin": "Garde De Nuit"
+   },
+   "source_ends": {
+    "lematin": "2026-12-13T09:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "casablanca-belle-vue",
+   "start": "2026-12-12T11:52:00Z",
+   "end": "2026-12-13T09:00:00Z",
+   "kind": "24h",
+   "confidence": "confirmed",
+   "sources": [
+    "lematin",
+    "wadifapublic"
+   ],
+   "start_assumed": false,
+   "end_assumed": true,
+   "source_labels": {
+    "lematin": "Garde 24/24",
+    "wadifapublic": "De garde / Ouverte"
+   },
+   "source_ends": {
+    "lematin": "2026-12-13T09:00:00Z",
+    "wadifapublic": "2026-12-13T09:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "casablanca-croix-verte",
+   "start": "2026-12-12T09:00:00Z",
+   "end": "2026-12-12T23:00:00Z",
+   "kind": "day",
+   "confidence": "single",
+   "sources": [
+    "lematin"
+   ],
+   "start_assumed": true,
+   "end_assumed": true,
+   "source_labels": {
+    "lematin": "Garde De Jour"
+   },
+   "source_ends": {
+    "lematin": "2026-12-12T23:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "casablanca-d-anfa",
+   "start": "2026-12-12T11:52:00Z",
+   "end": "2026-12-13T09:00:00Z",
+   "kind": "24h",
+   "confidence": "confirmed",
+   "sources": [
+    "lematin",
+    "wadifapublic"
+   ],
+   "start_assumed": false,
+   "end_assumed": true,
+   "source_labels": {
+    "lematin": "Garde 24/24",
+    "wadifapublic": "De garde / Ouverte"
+   },
+   "source_ends": {
+    "lematin": "2026-12-13T09:00:00Z",
+    "wadifapublic": "2026-12-13T09:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "casablanca-doukkala",
+   "start": "2026-12-12T09:00:00Z",
+   "end": "2026-12-13T09:00:00Z",
+   "kind": "24h",
+   "confidence": "single",
+   "sources": [
+    "lematin"
+   ],
+   "start_assumed": true,
+   "end_assumed": true,
+   "source_labels": {
+    "lematin": "Garde De Nuit"
+   },
+   "source_ends": {
+    "lematin": "2026-12-13T09:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "casablanca-dune-d-anfa",
+   "start": "2026-12-12T09:00:00Z",
+   "end": "2026-12-12T23:00:00Z",
+   "kind": "day",
+   "confidence": "single",
+   "sources": [
+    "lematin"
+   ],
+   "start_assumed": true,
+   "end_assumed": true,
+   "source_labels": {
+    "lematin": "Garde De Jour"
+   },
+   "source_ends": {
+    "lematin": "2026-12-12T23:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "casablanca-dyar-al-wafaa",
+   "start": "2026-12-12T11:52:00Z",
+   "end": "2026-12-13T09:00:00Z",
+   "kind": "24h",
+   "confidence": "confirmed",
+   "sources": [
+    "lematin",
+    "wadifapublic"
+   ],
+   "start_assumed": false,
+   "end_assumed": true,
+   "source_labels": {
+    "lematin": "Garde 24/24",
+    "wadifapublic": "De garde / Ouverte"
+   },
+   "source_ends": {
+    "lematin": "2026-12-13T09:00:00Z",
+    "wadifapublic": "2026-12-13T09:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "casablanca-el-fida",
+   "start": "2026-12-12T09:00:00Z",
+   "end": "2026-12-12T23:00:00Z",
+   "kind": "day",
+   "confidence": "single",
+   "sources": [
+    "lematin"
+   ],
+   "start_assumed": true,
+   "end_assumed": true,
+   "source_labels": {
+    "lematin": "Garde De Jour"
+   },
+   "source_ends": {
+    "lematin": "2026-12-12T23:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "casablanca-el-hilal",
+   "start": "2026-12-12T11:52:00Z",
+   "end": "2026-12-13T09:00:00Z",
+   "kind": "24h",
+   "confidence": "confirmed",
+   "sources": [
+    "lematin",
+    "wadifapublic"
+   ],
+   "start_assumed": false,
+   "end_assumed": true,
+   "source_labels": {
+    "lematin": "Garde 24/24",
+    "wadifapublic": "De garde / Ouverte"
+   },
+   "source_ends": {
+    "lematin": "2026-12-13T09:00:00Z",
+    "wadifapublic": "2026-12-13T09:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "casablanca-esseha",
+   "start": "2026-12-12T09:00:00Z",
+   "end": "2026-12-13T09:00:00Z",
+   "kind": "24h",
+   "confidence": "single",
+   "sources": [
+    "lematin"
+   ],
+   "start_assumed": true,
+   "end_assumed": true,
+   "source_labels": {
+    "lematin": "Garde De Nuit"
+   },
+   "source_ends": {
+    "lematin": "2026-12-13T09:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "casablanca-fouarat",
+   "start": "2026-12-12T09:00:00Z",
+   "end": "2026-12-13T09:00:00Z",
+   "kind": "24h",
+   "confidence": "single",
+   "sources": [
+    "lematin"
+   ],
+   "start_assumed": true,
+   "end_assumed": true,
+   "source_labels": {
+    "lematin": "Garde De Nuit"
+   },
+   "source_ends": {
+    "lematin": "2026-12-13T09:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "casablanca-hakam",
+   "start": "2026-12-12T09:00:00Z",
+   "end": "2026-12-13T09:00:00Z",
+   "kind": "24h",
+   "confidence": "single",
+   "sources": [
+    "lematin"
+   ],
+   "start_assumed": true,
+   "end_assumed": true,
+   "source_labels": {
+    "lematin": "Garde De Nuit"
+   },
+   "source_ends": {
+    "lematin": "2026-12-13T09:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "casablanca-hay-al-madrassa",
+   "start": "2026-12-12T09:00:00Z",
+   "end": "2026-12-13T09:00:00Z",
+   "kind": "24h",
+   "confidence": "single",
+   "sources": [
+    "lematin"
+   ],
+   "start_assumed": true,
+   "end_assumed": true,
+   "source_labels": {
+    "lematin": "Garde De Nuit"
+   },
+   "source_ends": {
+    "lematin": "2026-12-13T09:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "casablanca-hay-el-masjid",
+   "start": "2026-12-12T11:52:00Z",
+   "end": "2026-12-13T09:00:00Z",
+   "kind": "24h",
+   "confidence": "confirmed",
+   "sources": [
+    "lematin",
+    "wadifapublic"
+   ],
+   "start_assumed": false,
+   "end_assumed": true,
+   "source_labels": {
+    "lematin": "Garde 24/24",
+    "wadifapublic": "De garde / Ouverte"
+   },
+   "source_ends": {
+    "lematin": "2026-12-13T09:00:00Z",
+    "wadifapublic": "2026-12-13T09:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "casablanca-hsibou",
+   "start": "2026-12-12T11:52:00Z",
+   "end": "2026-12-13T09:00:00Z",
+   "kind": "24h",
+   "confidence": "confirmed",
+   "sources": [
+    "lematin",
+    "wadifapublic"
+   ],
+   "start_assumed": false,
+   "end_assumed": true,
+   "source_labels": {
+    "lematin": "Garde 24/24",
+    "wadifapublic": "De garde / Ouverte"
+   },
+   "source_ends": {
+    "lematin": "2026-12-13T09:00:00Z",
+    "wadifapublic": "2026-12-13T09:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "casablanca-ibn-khaldoun",
+   "start": "2026-12-12T09:00:00Z",
+   "end": "2026-12-13T09:00:00Z",
+   "kind": "24h",
+   "confidence": "single",
+   "sources": [
+    "lematin"
+   ],
+   "start_assumed": true,
+   "end_assumed": true,
+   "source_labels": {
+    "lematin": "Garde De Nuit"
+   },
+   "source_ends": {
+    "lematin": "2026-12-13T09:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "casablanca-kastalani",
+   "start": "2026-12-12T09:00:00Z",
+   "end": "2026-12-13T09:00:00Z",
+   "kind": "24h",
+   "confidence": "single",
+   "sources": [
+    "lematin"
+   ],
+   "start_assumed": true,
+   "end_assumed": true,
+   "source_labels": {
+    "lematin": "Garde De Nuit"
+   },
+   "source_ends": {
+    "lematin": "2026-12-13T09:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "casablanca-l-hopital-med-v",
+   "start": "2026-12-12T09:00:00Z",
+   "end": "2026-12-13T09:00:00Z",
+   "kind": "24h",
+   "confidence": "single",
+   "sources": [
+    "lematin"
+   ],
+   "start_assumed": true,
+   "end_assumed": true,
+   "source_labels": {
+    "lematin": "Garde De Nuit"
+   },
+   "source_ends": {
+    "lematin": "2026-12-13T09:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "casablanca-loukkos",
+   "start": "2026-12-12T09:00:00Z",
+   "end": "2026-12-13T09:00:00Z",
+   "kind": "24h",
+   "confidence": "single",
+   "sources": [
+    "lematin"
+   ],
+   "start_assumed": true,
+   "end_assumed": true,
+   "source_labels": {
+    "lematin": "Garde De Nuit"
+   },
+   "source_ends": {
+    "lematin": "2026-12-13T09:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "casablanca-m-calla",
+   "start": "2026-12-12T11:52:00Z",
+   "end": "2026-12-13T09:00:00Z",
+   "kind": "24h",
+   "confidence": "confirmed",
+   "sources": [
+    "lematin",
+    "wadifapublic"
+   ],
+   "start_assumed": false,
+   "end_assumed": true,
+   "source_labels": {
+    "lematin": "Garde 24/24",
+    "wadifapublic": "De garde / Ouverte"
+   },
+   "source_ends": {
+    "lematin": "2026-12-13T09:00:00Z",
+    "wadifapublic": "2026-12-13T09:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "casablanca-madinati",
+   "start": "2026-12-12T09:00:00Z",
+   "end": "2026-12-13T09:00:00Z",
+   "kind": "24h",
+   "confidence": "single",
+   "sources": [
+    "lematin"
+   ],
+   "start_assumed": true,
+   "end_assumed": true,
+   "source_labels": {
+    "lematin": "Garde De Nuit"
+   },
+   "source_ends": {
+    "lematin": "2026-12-13T09:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "casablanca-mimosas",
+   "start": "2026-12-12T09:00:00Z",
+   "end": "2026-12-12T23:00:00Z",
+   "kind": "day",
+   "confidence": "single",
+   "sources": [
+    "lematin"
+   ],
+   "start_assumed": true,
+   "end_assumed": true,
+   "source_labels": {
+    "lematin": "Garde De Jour"
+   },
+   "source_ends": {
+    "lematin": "2026-12-12T23:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "casablanca-nabila",
+   "start": "2026-12-12T09:00:00Z",
+   "end": "2026-12-13T09:00:00Z",
+   "kind": "24h",
+   "confidence": "single",
+   "sources": [
+    "lematin"
+   ],
+   "start_assumed": true,
+   "end_assumed": true,
+   "source_labels": {
+    "lematin": "Garde De Nuit"
+   },
+   "source_ends": {
+    "lematin": "2026-12-13T09:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "casablanca-noon",
+   "start": "2026-12-12T09:00:00Z",
+   "end": "2026-12-13T09:00:00Z",
+   "kind": "24h",
+   "confidence": "single",
+   "sources": [
+    "lematin"
+   ],
+   "start_assumed": true,
+   "end_assumed": true,
+   "source_labels": {
+    "lematin": "Garde De Nuit"
+   },
+   "source_ends": {
+    "lematin": "2026-12-13T09:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "casablanca-oceania",
+   "start": "2026-12-12T09:00:00Z",
+   "end": "2026-12-13T09:00:00Z",
+   "kind": "24h",
+   "confidence": "single",
+   "sources": [
+    "lematin"
+   ],
+   "start_assumed": true,
+   "end_assumed": true,
+   "source_labels": {
+    "lematin": "Garde De Nuit"
+   },
+   "source_ends": {
+    "lematin": "2026-12-13T09:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "casablanca-olympia",
+   "start": "2026-12-12T11:52:00Z",
+   "end": "2026-12-13T09:00:00Z",
+   "kind": "24h",
+   "confidence": "confirmed",
+   "sources": [
+    "lematin",
+    "wadifapublic"
+   ],
+   "start_assumed": false,
+   "end_assumed": true,
+   "source_labels": {
+    "lematin": "Garde 24/24",
+    "wadifapublic": "De garde / Ouverte"
+   },
+   "source_ends": {
+    "lematin": "2026-12-13T09:00:00Z",
+    "wadifapublic": "2026-12-13T09:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "casablanca-oussama",
+   "start": "2026-12-12T11:52:00Z",
+   "end": "2026-12-13T09:00:00Z",
+   "kind": "24h",
+   "confidence": "confirmed",
+   "sources": [
+    "lematin",
+    "wadifapublic"
+   ],
+   "start_assumed": false,
+   "end_assumed": true,
+   "source_labels": {
+    "lematin": "Garde 24/24",
+    "wadifapublic": "De garde / Ouverte"
+   },
+   "source_ends": {
+    "lematin": "2026-12-13T09:00:00Z",
+    "wadifapublic": "2026-12-13T09:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "casablanca-peuple",
+   "start": "2026-12-12T09:00:00Z",
+   "end": "2026-12-12T23:00:00Z",
+   "kind": "day",
+   "confidence": "single",
+   "sources": [
+    "lematin"
+   ],
+   "start_assumed": true,
+   "end_assumed": true,
+   "source_labels": {
+    "lematin": "Garde De Jour"
+   },
+   "source_ends": {
+    "lematin": "2026-12-12T23:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "casablanca-prolongement-2-mars",
+   "start": "2026-12-12T09:00:00Z",
+   "end": "2026-12-13T09:00:00Z",
+   "kind": "24h",
+   "confidence": "single",
+   "sources": [
+    "lematin"
+   ],
+   "start_assumed": true,
+   "end_assumed": true,
+   "source_labels": {
+    "lematin": "Garde De Nuit"
+   },
+   "source_ends": {
+    "lematin": "2026-12-13T09:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "casablanca-rabii-al-moustakbal",
+   "start": "2026-12-12T11:52:00Z",
+   "end": "2026-12-13T09:00:00Z",
+   "kind": "24h",
+   "confidence": "confirmed",
+   "sources": [
+    "lematin",
+    "wadifapublic"
+   ],
+   "start_assumed": false,
+   "end_assumed": true,
+   "source_labels": {
+    "lematin": "Garde 24/24",
+    "wadifapublic": "De garde / Ouverte"
+   },
+   "source_ends": {
+    "lematin": "2026-12-13T09:00:00Z",
+    "wadifapublic": "2026-12-13T09:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "casablanca-rahmani",
+   "start": "2026-12-12T11:52:00Z",
+   "end": "2026-12-13T09:00:00Z",
+   "kind": "24h",
+   "confidence": "confirmed",
+   "sources": [
+    "lematin",
+    "wadifapublic"
+   ],
+   "start_assumed": false,
+   "end_assumed": true,
+   "source_labels": {
+    "lematin": "Garde 24/24",
+    "wadifapublic": "De garde / Ouverte"
+   },
+   "source_ends": {
+    "lematin": "2026-12-13T09:00:00Z",
+    "wadifapublic": "2026-12-13T09:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "casablanca-riad-sidi-moumen",
+   "start": "2026-12-12T09:00:00Z",
+   "end": "2026-12-12T23:00:00Z",
+   "kind": "day",
+   "confidence": "single",
+   "sources": [
+    "lematin"
+   ],
+   "start_assumed": true,
+   "end_assumed": true,
+   "source_labels": {
+    "lematin": "Garde De Jour"
+   },
+   "source_ends": {
+    "lematin": "2026-12-12T23:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "casablanca-rosa",
+   "start": "2026-12-12T09:00:00Z",
+   "end": "2026-12-12T23:00:00Z",
+   "kind": "day",
+   "confidence": "single",
+   "sources": [
+    "lematin"
+   ],
+   "start_assumed": true,
+   "end_assumed": true,
+   "source_labels": {
+    "lematin": "Garde De Jour"
+   },
+   "source_ends": {
+    "lematin": "2026-12-12T23:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "casablanca-skiba",
+   "start": "2026-12-12T11:52:00Z",
+   "end": "2026-12-13T09:00:00Z",
+   "kind": "24h",
+   "confidence": "confirmed",
+   "sources": [
+    "lematin",
+    "wadifapublic"
+   ],
+   "start_assumed": false,
+   "end_assumed": true,
+   "source_labels": {
+    "lematin": "Garde 24/24",
+    "wadifapublic": "De garde / Ouverte"
+   },
+   "source_ends": {
+    "lematin": "2026-12-13T09:00:00Z",
+    "wadifapublic": "2026-12-13T09:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "casablanca-soufiane",
+   "start": "2026-12-12T11:52:00Z",
+   "end": "2026-12-13T09:00:00Z",
+   "kind": "24h",
+   "confidence": "confirmed",
+   "sources": [
+    "lematin",
+    "wadifapublic"
+   ],
+   "start_assumed": false,
+   "end_assumed": true,
+   "source_labels": {
+    "lematin": "Garde 24/24",
+    "wadifapublic": "De garde / Ouverte"
+   },
+   "source_ends": {
+    "lematin": "2026-12-13T09:00:00Z",
+    "wadifapublic": "2026-12-13T09:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "casablanca-tmime",
+   "start": "2026-12-12T09:00:00Z",
+   "end": "2026-12-12T23:00:00Z",
+   "kind": "day",
+   "confidence": "single",
+   "sources": [
+    "lematin"
+   ],
+   "start_assumed": true,
+   "end_assumed": true,
+   "source_labels": {
+    "lematin": "Garde De Jour"
+   },
+   "source_ends": {
+    "lematin": "2026-12-12T23:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "casablanca-valencia",
+   "start": "2026-12-12T09:00:00Z",
+   "end": "2026-12-13T09:00:00Z",
+   "kind": "24h",
+   "confidence": "single",
+   "sources": [
+    "lematin"
+   ],
+   "start_assumed": true,
+   "end_assumed": true,
+   "source_labels": {
+    "lematin": "Garde De Nuit"
+   },
+   "source_ends": {
+    "lematin": "2026-12-13T09:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "chefchaouen-assalam",
+   "start": "2026-12-11T09:00:00Z",
+   "end": "2026-12-12T09:00:00Z",
+   "kind": "24h",
+   "confidence": "single",
+   "sources": [
+    "sahha"
+   ],
+   "start_assumed": false,
+   "end_assumed": false,
+   "source_labels": {
+    "sahha": "24h/24"
+   },
+   "source_ends": {
+    "sahha": "2026-12-12T09:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "chefchaouen-dhar-ben-ayad",
+   "start": "2026-12-11T09:00:00Z",
+   "end": "2026-12-12T09:00:00Z",
+   "kind": "24h",
+   "confidence": "single",
+   "sources": [
+    "sahha"
+   ],
+   "start_assumed": false,
+   "end_assumed": false,
+   "source_labels": {
+    "sahha": "24h/24"
+   },
+   "source_ends": {
+    "sahha": "2026-12-12T09:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "chefchaouen-province",
+   "start": "2026-12-11T09:00:00Z",
+   "end": "2026-12-12T09:00:00Z",
+   "kind": "24h",
+   "confidence": "single",
+   "sources": [
+    "sahha"
+   ],
+   "start_assumed": false,
+   "end_assumed": false,
+   "source_labels": {
+    "sahha": "24h/24"
+   },
+   "source_ends": {
+    "sahha": "2026-12-12T09:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "chefchaouen-ras-el-ma",
+   "start": "2026-12-11T09:00:00Z",
+   "end": "2026-12-11T23:00:00Z",
+   "kind": "day",
+   "confidence": "single",
+   "sources": [
+    "sahha"
+   ],
+   "start_assumed": false,
+   "end_assumed": false,
+   "source_labels": {
+    "sahha": "jusqu'à 23:00"
+   },
+   "source_ends": {
+    "sahha": "2026-12-11T23:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "dakhla-al-wahda",
+   "start": "2026-12-11T09:00:00Z",
+   "end": "2026-12-12T00:00:00Z",
+   "kind": "day",
+   "confidence": "single",
+   "sources": [
+    "sahha"
+   ],
+   "start_assumed": false,
+   "end_assumed": false,
+   "source_labels": {
+    "sahha": "24h/24"
+   },
+   "source_ends": {
+    "sahha": "2026-12-12T00:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "dcheira-lot-couscouss",
+   "start": "2026-12-12T11:52:00Z",
+   "end": "2026-12-13T09:00:00Z",
+   "kind": "24h",
+   "confidence": "single",
+   "sources": [
+    "wadifapublic"
+   ],
+   "start_assumed": false,
+   "end_assumed": true,
+   "source_labels": {
+    "wadifapublic": "De garde / Ouverte"
+   },
+   "source_ends": {
+    "wadifapublic": "2026-12-13T09:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "el-jadida-al-boustane",
+   "start": "2026-12-11T09:00:00Z",
+   "end": "2026-12-11T22:00:00Z",
+   "kind": "day",
+   "confidence": "single",
+   "sources": [
+    "sahha"
+   ],
+   "start_assumed": false,
+   "end_assumed": false,
+   "source_labels": {
+    "sahha": "jusqu'à 22:00"
+   },
+   "source_ends": {
+    "sahha": "2026-12-11T22:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "el-jadida-al-moutanabi",
+   "start": "2026-12-11T09:00:00Z",
+   "end": "2026-12-11T22:00:00Z",
+   "kind": "day",
+   "confidence": "single",
+   "sources": [
+    "sahha"
+   ],
+   "start_assumed": false,
+   "end_assumed": false,
+   "source_labels": {
+    "sahha": "jusqu'à 22:00"
+   },
+   "source_ends": {
+    "sahha": "2026-12-11T22:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "el-jadida-annakhil",
+   "start": "2026-12-11T09:00:00Z",
+   "end": "2026-12-11T22:00:00Z",
+   "kind": "day",
+   "confidence": "single",
+   "sources": [
+    "sahha"
+   ],
+   "start_assumed": false,
+   "end_assumed": false,
+   "source_labels": {
+    "sahha": "jusqu'à 22:00"
+   },
+   "source_ends": {
+    "sahha": "2026-12-11T22:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "el-jadida-ennour",
+   "start": "2026-12-11T09:00:00Z",
+   "end": "2026-12-12T09:00:00Z",
+   "kind": "24h",
+   "confidence": "single",
+   "sources": [
+    "sahha"
+   ],
+   "start_assumed": false,
+   "end_assumed": false,
+   "source_labels": {
+    "sahha": "24h/24"
+   },
+   "source_ends": {
+    "sahha": "2026-12-12T09:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "el-jadida-ibn-sina",
+   "start": "2026-12-11T09:00:00Z",
+   "end": "2026-12-11T22:00:00Z",
+   "kind": "day",
+   "confidence": "single",
+   "sources": [
+    "sahha"
+   ],
+   "start_assumed": false,
+   "end_assumed": false,
+   "source_labels": {
+    "sahha": "jusqu'à 22:00"
+   },
+   "source_ends": {
+    "sahha": "2026-12-11T22:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "el-jadida-lalla-zahra",
+   "start": "2026-12-11T09:00:00Z",
+   "end": "2026-12-11T22:00:00Z",
+   "kind": "day",
+   "confidence": "single",
+   "sources": [
+    "sahha"
+   ],
+   "start_assumed": false,
+   "end_assumed": false,
+   "source_labels": {
+    "sahha": "jusqu'à 22:00"
+   },
+   "source_ends": {
+    "sahha": "2026-12-11T22:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "el-jadida-marjana",
+   "start": "2026-12-11T09:00:00Z",
+   "end": "2026-12-11T22:00:00Z",
+   "kind": "day",
+   "confidence": "single",
+   "sources": [
+    "sahha"
+   ],
+   "start_assumed": false,
+   "end_assumed": false,
+   "source_labels": {
+    "sahha": "jusqu'à 22:00"
+   },
+   "source_ends": {
+    "sahha": "2026-12-11T22:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "el-jadida-nouvelle",
+   "start": "2026-12-11T09:00:00Z",
+   "end": "2026-12-11T22:00:00Z",
+   "kind": "day",
+   "confidence": "single",
+   "sources": [
+    "sahha"
+   ],
+   "start_assumed": false,
+   "end_assumed": false,
+   "source_labels": {
+    "sahha": "jusqu'à 22:00"
+   },
+   "source_ends": {
+    "sahha": "2026-12-11T22:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "el-jadida-ouassat-el-jadida",
+   "start": "2026-12-11T09:00:00Z",
+   "end": "2026-12-11T22:00:00Z",
+   "kind": "day",
+   "confidence": "single",
+   "sources": [
+    "sahha"
+   ],
+   "start_assumed": false,
+   "end_assumed": false,
+   "source_labels": {
+    "sahha": "jusqu'à 22:00"
+   },
+   "source_ends": {
+    "sahha": "2026-12-11T22:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "el-jadida-sherif",
+   "start": "2026-12-11T09:00:00Z",
+   "end": "2026-12-11T22:00:00Z",
+   "kind": "day",
+   "confidence": "single",
+   "sources": [
+    "sahha"
+   ],
+   "start_assumed": false,
+   "end_assumed": false,
+   "source_labels": {
+    "sahha": "jusqu'à 22:00"
+   },
+   "source_ends": {
+    "sahha": "2026-12-11T22:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "el-kelaa-des-sraghna-khalifi",
+   "start": "2026-12-12T11:52:00Z",
+   "end": "2026-12-13T09:00:00Z",
+   "kind": "24h",
+   "confidence": "single",
+   "sources": [
+    "wadifapublic"
+   ],
+   "start_assumed": false,
+   "end_assumed": true,
+   "source_labels": {
+    "wadifapublic": "De garde / Ouverte"
+   },
+   "source_ends": {
+    "wadifapublic": "2026-12-13T09:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "errachidia-al-aati",
+   "start": "2026-12-11T21:00:00Z",
+   "end": "2026-12-12T09:00:00Z",
+   "kind": "night",
+   "confidence": "single",
+   "sources": [
+    "sahha"
+   ],
+   "start_assumed": false,
+   "end_assumed": false,
+   "source_labels": {
+    "sahha": "24h/24"
+   },
+   "source_ends": {
+    "sahha": "2026-12-12T09:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "errachidia-vallees",
+   "start": "2026-12-11T21:00:00Z",
+   "end": "2026-12-12T09:00:00Z",
+   "kind": "night",
+   "confidence": "single",
+   "sources": [
+    "sahha"
+   ],
+   "start_assumed": false,
+   "end_assumed": false,
+   "source_labels": {
+    "sahha": "24h/24"
+   },
+   "source_ends": {
+    "sahha": "2026-12-12T09:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "essaouira-gare",
+   "start": "2026-12-11T21:00:00Z",
+   "end": "2026-12-12T09:00:00Z",
+   "kind": "night",
+   "confidence": "single",
+   "sources": [
+    "sahha"
+   ],
+   "start_assumed": false,
+   "end_assumed": false,
+   "source_labels": {
+    "sahha": "24h/24"
+   },
+   "source_ends": {
+    "sahha": "2026-12-12T09:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "fes-al-fadila",
+   "start": "2026-12-12T11:52:00Z",
+   "end": "2026-12-13T09:00:00Z",
+   "kind": "24h",
+   "confidence": "single",
+   "sources": [
+    "wadifapublic"
+   ],
+   "start_assumed": false,
+   "end_assumed": true,
+   "source_labels": {
+    "wadifapublic": "De garde / Ouverte"
+   },
+   "source_ends": {
+    "wadifapublic": "2026-12-13T09:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "fes-boutouil",
+   "start": "2026-12-12T09:00:00Z",
+   "end": "2026-12-13T09:00:00Z",
+   "kind": "24h",
+   "confidence": "single",
+   "sources": [
+    "lematin"
+   ],
+   "start_assumed": true,
+   "end_assumed": true,
+   "source_labels": {
+    "lematin": "Garde 24/24"
+   },
+   "source_ends": {
+    "lematin": "2026-12-13T09:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "fes-bouziane",
+   "start": "2026-12-12T11:52:00Z",
+   "end": "2026-12-13T09:00:00Z",
+   "kind": "24h",
+   "confidence": "single",
+   "sources": [
+    "wadifapublic"
+   ],
+   "start_assumed": false,
+   "end_assumed": true,
+   "source_labels": {
+    "wadifapublic": "De garde / Ouverte"
+   },
+   "source_ends": {
+    "wadifapublic": "2026-12-13T09:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "fes-chifa",
+   "start": "2026-12-12T11:52:00Z",
+   "end": "2026-12-13T09:00:00Z",
+   "kind": "24h",
+   "confidence": "single",
+   "sources": [
+    "wadifapublic"
+   ],
+   "start_assumed": false,
+   "end_assumed": true,
+   "source_labels": {
+    "wadifapublic": "De garde / Ouverte"
+   },
+   "source_ends": {
+    "wadifapublic": "2026-12-13T09:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "fes-elhijazi",
+   "start": "2026-12-12T09:00:00Z",
+   "end": "2026-12-13T09:00:00Z",
+   "kind": "24h",
+   "confidence": "single",
+   "sources": [
+    "lematin"
+   ],
+   "start_assumed": true,
+   "end_assumed": true,
+   "source_labels": {
+    "lematin": "Garde 24/24"
+   },
+   "source_ends": {
+    "lematin": "2026-12-13T09:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "fes-faiza",
+   "start": "2026-12-12T09:00:00Z",
+   "end": "2026-12-13T09:00:00Z",
+   "kind": "24h",
+   "confidence": "single",
+   "sources": [
+    "lematin"
+   ],
+   "start_assumed": true,
+   "end_assumed": true,
+   "source_labels": {
+    "lematin": "Garde 24/24"
+   },
+   "source_ends": {
+    "lematin": "2026-12-13T09:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "fes-haj-bensalem",
+   "start": "2026-12-12T11:52:00Z",
+   "end": "2026-12-13T09:00:00Z",
+   "kind": "24h",
+   "confidence": "single",
+   "sources": [
+    "wadifapublic"
+   ],
+   "start_assumed": false,
+   "end_assumed": true,
+   "source_labels": {
+    "wadifapublic": "De garde / Ouverte"
+   },
+   "source_ends": {
+    "wadifapublic": "2026-12-13T09:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "fes-ibn-nafis",
+   "start": "2026-12-12T11:52:00Z",
+   "end": "2026-12-13T09:00:00Z",
+   "kind": "24h",
+   "confidence": "single",
+   "sources": [
+    "wadifapublic"
+   ],
+   "start_assumed": false,
+   "end_assumed": true,
+   "source_labels": {
+    "wadifapublic": "De garde / Ouverte"
+   },
+   "source_ends": {
+    "wadifapublic": "2026-12-13T09:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "fes-mounia",
+   "start": "2026-12-12T11:52:00Z",
+   "end": "2026-12-13T09:00:00Z",
+   "kind": "24h",
+   "confidence": "single",
+   "sources": [
+    "wadifapublic"
+   ],
+   "start_assumed": false,
+   "end_assumed": true,
+   "source_labels": {
+    "wadifapublic": "De garde / Ouverte"
+   },
+   "source_ends": {
+    "wadifapublic": "2026-12-13T09:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "guelmim-almahatta",
+   "start": "2026-12-11T21:00:00Z",
+   "end": "2026-12-12T09:00:00Z",
+   "kind": "night",
+   "confidence": "single",
+   "sources": [
+    "sahha"
+   ],
+   "start_assumed": false,
+   "end_assumed": false,
+   "source_labels": {
+    "sahha": "24h/24"
+   },
+   "source_ends": {
+    "sahha": "2026-12-12T09:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "guercif-ibn-rochd",
+   "start": "2026-12-11T09:00:00Z",
+   "end": "2026-12-12T09:00:00Z",
+   "kind": "24h",
+   "confidence": "single",
+   "sources": [
+    "sahha"
+   ],
+   "start_assumed": false,
+   "end_assumed": false,
+   "source_labels": {
+    "sahha": "24h/24"
+   },
+   "source_ends": {
+    "sahha": "2026-12-12T09:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "inezgane-al-moggar",
+   "start": "2026-12-12T11:52:00Z",
+   "end": "2026-12-13T09:00:00Z",
+   "kind": "24h",
+   "confidence": "single",
+   "sources": [
+    "wadifapublic"
+   ],
+   "start_assumed": false,
+   "end_assumed": true,
+   "source_labels": {
+    "wadifapublic": "De garde / Ouverte"
+   },
+   "source_ends": {
+    "wadifapublic": "2026-12-13T09:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "kasba-tadla-l-hopital",
+   "start": "2026-12-12T11:52:00Z",
+   "end": "2026-12-13T09:00:00Z",
+   "kind": "24h",
+   "confidence": "single",
+   "sources": [
+    "wadifapublic"
+   ],
+   "start_assumed": false,
+   "end_assumed": true,
+   "source_labels": {
+    "wadifapublic": "De garde / Ouverte"
+   },
+   "source_ends": {
+    "wadifapublic": "2026-12-13T09:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "kenitra-al-ghofrane",
+   "start": "2026-12-12T09:00:00Z",
+   "end": "2026-12-12T20:00:00Z",
+   "kind": "day",
+   "confidence": "confirmed",
+   "sources": [
+    "sahha",
+    "wadifapublic"
+   ],
+   "start_assumed": false,
+   "end_assumed": false,
+   "source_labels": {
+    "sahha": "jusqu'à 20:00",
+    "wadifapublic": "De garde / Ouverte"
+   },
+   "source_ends": {
+    "sahha": "2026-12-12T20:00:00Z",
+    "wadifapublic": "2026-12-13T09:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "kenitra-cherkaoui",
+   "start": "2026-12-11T11:00:00Z",
+   "end": "2026-12-12T11:00:00Z",
+   "kind": "24h",
+   "confidence": "single",
+   "sources": [
+    "sahha"
+   ],
+   "start_assumed": false,
+   "end_assumed": false,
+   "source_labels": {
+    "sahha": "24h/24"
+   },
+   "source_ends": {
+    "sahha": "2026-12-12T11:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "kenitra-domitienne",
+   "start": "2026-12-11T11:00:00Z",
+   "end": "2026-12-12T11:00:00Z",
+   "kind": "24h",
+   "confidence": "single",
+   "sources": [
+    "sahha"
+   ],
+   "start_assumed": false,
+   "end_assumed": false,
+   "source_labels": {
+    "sahha": "24h/24"
+   },
+   "source_ends": {
+    "sahha": "2026-12-12T11:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "kenitra-laila",
+   "start": "2026-12-12T11:52:00Z",
+   "end": "2026-12-13T09:00:00Z",
+   "kind": "24h",
+   "confidence": "single",
+   "sources": [
+    "wadifapublic"
+   ],
+   "start_assumed": false,
+   "end_assumed": true,
+   "source_labels": {
+    "wadifapublic": "De garde / Ouverte"
+   },
+   "source_ends": {
+    "wadifapublic": "2026-12-13T09:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "kenitra-saadaoui",
+   "start": "2026-12-12T09:00:00Z",
+   "end": "2026-12-14T09:00:00Z",
+   "kind": "24h",
+   "confidence": "single",
+   "sources": [
+    "guidepharmacies"
+   ],
+   "start_assumed": true,
+   "end_assumed": true,
+   "source_labels": {
+    "guidepharmacies": "Kasba Mehdia 24h/24h"
+   },
+   "source_ends": {
+    "guidepharmacies": "2026-12-14T09:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "khemisset-alkawthar",
+   "start": "2026-12-11T09:00:00Z",
+   "end": "2026-12-12T09:00:00Z",
+   "kind": "24h",
+   "confidence": "single",
+   "sources": [
+    "sahha"
+   ],
+   "start_assumed": false,
+   "end_assumed": false,
+   "source_labels": {
+    "sahha": "24h/24"
+   },
+   "source_ends": {
+    "sahha": "2026-12-12T09:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "khemisset-sidi-ghrib",
+   "start": "2026-12-11T09:00:00Z",
+   "end": "2026-12-12T09:00:00Z",
+   "kind": "24h",
+   "confidence": "single",
+   "sources": [
+    "sahha"
+   ],
+   "start_assumed": false,
+   "end_assumed": false,
+   "source_labels": {
+    "sahha": "24h/24"
+   },
+   "source_ends": {
+    "sahha": "2026-12-12T09:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "khenifra-ghrissi",
+   "start": "2026-12-12T11:52:00Z",
+   "end": "2026-12-13T09:00:00Z",
+   "kind": "24h",
+   "confidence": "single",
+   "sources": [
+    "wadifapublic"
+   ],
+   "start_assumed": false,
+   "end_assumed": true,
+   "source_labels": {
+    "wadifapublic": "De garde / Ouverte"
+   },
+   "source_ends": {
+    "wadifapublic": "2026-12-13T09:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "khenifra-ibn-rochd",
+   "start": "2026-12-11T09:00:00Z",
+   "end": "2026-12-12T09:00:00Z",
+   "kind": "24h",
+   "confidence": "single",
+   "sources": [
+    "sahha"
+   ],
+   "start_assumed": false,
+   "end_assumed": false,
+   "source_labels": {
+    "sahha": "24h/24"
+   },
+   "source_ends": {
+    "sahha": "2026-12-12T09:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "khenifra-tazart-iaradan",
+   "start": "2026-12-11T09:00:00Z",
+   "end": "2026-12-12T09:00:00Z",
+   "kind": "24h",
+   "confidence": "single",
+   "sources": [
+    "sahha"
+   ],
+   "start_assumed": false,
+   "end_assumed": false,
+   "source_labels": {
+    "sahha": "24h/24"
+   },
+   "source_ends": {
+    "sahha": "2026-12-12T09:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "khouribga-anssam",
+   "start": "2026-12-12T11:52:00Z",
+   "end": "2026-12-13T09:00:00Z",
+   "kind": "24h",
+   "confidence": "single",
+   "sources": [
+    "wadifapublic"
+   ],
+   "start_assumed": false,
+   "end_assumed": true,
+   "source_labels": {
+    "wadifapublic": "De garde / Ouverte"
+   },
+   "source_ends": {
+    "wadifapublic": "2026-12-13T09:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "khouribga-essaten",
+   "start": "2026-12-12T11:52:00Z",
+   "end": "2026-12-13T09:00:00Z",
+   "kind": "24h",
+   "confidence": "single",
+   "sources": [
+    "wadifapublic"
+   ],
+   "start_assumed": false,
+   "end_assumed": true,
+   "source_labels": {
+    "wadifapublic": "De garde / Ouverte"
+   },
+   "source_ends": {
+    "wadifapublic": "2026-12-13T09:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "laayoune-deredik",
+   "start": "2026-12-11T09:00:00Z",
+   "end": "2026-12-12T09:00:00Z",
+   "kind": "24h",
+   "confidence": "single",
+   "sources": [
+    "sahha"
+   ],
+   "start_assumed": false,
+   "end_assumed": false,
+   "source_labels": {
+    "sahha": "24h/24"
+   },
+   "source_ends": {
+    "sahha": "2026-12-12T09:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "laayoune-macha-allah",
+   "start": "2026-12-12T11:52:00Z",
+   "end": "2026-12-13T09:00:00Z",
+   "kind": "24h",
+   "confidence": "single",
+   "sources": [
+    "wadifapublic"
+   ],
+   "start_assumed": false,
+   "end_assumed": true,
+   "source_labels": {
+    "wadifapublic": "De garde / Ouverte"
+   },
+   "source_ends": {
+    "wadifapublic": "2026-12-13T09:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "laayoune-marj-al-zohour",
+   "start": "2026-12-12T11:52:00Z",
+   "end": "2026-12-13T09:00:00Z",
+   "kind": "24h",
+   "confidence": "single",
+   "sources": [
+    "wadifapublic"
+   ],
+   "start_assumed": false,
+   "end_assumed": true,
+   "source_labels": {
+    "wadifapublic": "De garde / Ouverte"
+   },
+   "source_ends": {
+    "wadifapublic": "2026-12-13T09:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "laayoune-moulay-rachid",
+   "start": "2026-12-12T11:52:00Z",
+   "end": "2026-12-13T09:00:00Z",
+   "kind": "24h",
+   "confidence": "single",
+   "sources": [
+    "wadifapublic"
+   ],
+   "start_assumed": false,
+   "end_assumed": true,
+   "source_labels": {
+    "wadifapublic": "De garde / Ouverte"
+   },
+   "source_ends": {
+    "wadifapublic": "2026-12-13T09:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "larache-al-marssa",
+   "start": "2026-12-12T11:52:00Z",
+   "end": "2026-12-13T09:00:00Z",
+   "kind": "24h",
+   "confidence": "single",
+   "sources": [
+    "wadifapublic"
+   ],
+   "start_assumed": false,
+   "end_assumed": true,
+   "source_labels": {
+    "wadifapublic": "De garde / Ouverte"
+   },
+   "source_ends": {
+    "wadifapublic": "2026-12-13T09:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "larache-charkaoui",
+   "start": "2026-12-11T09:00:00Z",
+   "end": "2026-12-12T09:00:00Z",
+   "kind": "24h",
+   "confidence": "single",
+   "sources": [
+    "sahha"
+   ],
+   "start_assumed": false,
+   "end_assumed": false,
+   "source_labels": {
+    "sahha": "24h/24"
+   },
+   "source_ends": {
+    "sahha": "2026-12-12T09:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "marrakech-abwab-addoha",
+   "start": "2026-12-12T11:52:00Z",
+   "end": "2026-12-13T09:00:00Z",
+   "kind": "24h",
+   "confidence": "single",
+   "sources": [
+    "wadifapublic"
+   ],
+   "start_assumed": false,
+   "end_assumed": true,
+   "source_labels": {
+    "wadifapublic": "De garde / Ouverte"
+   },
+   "source_ends": {
+    "wadifapublic": "2026-12-13T09:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "marrakech-al-fajr",
+   "start": "2026-12-12T11:52:00Z",
+   "end": "2026-12-13T09:00:00Z",
+   "kind": "24h",
+   "confidence": "single",
+   "sources": [
+    "wadifapublic"
+   ],
+   "start_assumed": false,
+   "end_assumed": true,
+   "source_labels": {
+    "wadifapublic": "De garde / Ouverte"
+   },
+   "source_ends": {
+    "wadifapublic": "2026-12-13T09:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "marrakech-al-ikhlasse",
+   "start": "2026-12-12T11:52:00Z",
+   "end": "2026-12-13T09:00:00Z",
+   "kind": "24h",
+   "confidence": "single",
+   "sources": [
+    "wadifapublic"
+   ],
+   "start_assumed": false,
+   "end_assumed": true,
+   "source_labels": {
+    "wadifapublic": "De garde / Ouverte"
+   },
+   "source_ends": {
+    "wadifapublic": "2026-12-13T09:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "marrakech-al-izdihar",
+   "start": "2026-12-12T09:00:00Z",
+   "end": "2026-12-12T22:00:00Z",
+   "kind": "day",
+   "confidence": "single",
+   "sources": [
+    "sahha"
+   ],
+   "start_assumed": false,
+   "end_assumed": false,
+   "source_labels": {
+    "sahha": "jusqu'à 22:00"
+   },
+   "source_ends": {
+    "sahha": "2026-12-12T22:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "marrakech-anoual",
+   "start": "2026-12-12T09:00:00Z",
+   "end": "2026-12-12T22:00:00Z",
+   "kind": "day",
+   "confidence": "single",
+   "sources": [
+    "sahha"
+   ],
+   "start_assumed": false,
+   "end_assumed": false,
+   "source_labels": {
+    "sahha": "jusqu'à 22:00"
+   },
+   "source_ends": {
+    "sahha": "2026-12-12T22:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "marrakech-arset-ihiri",
+   "start": "2026-12-12T09:00:00Z",
+   "end": "2026-12-12T22:00:00Z",
+   "kind": "day",
+   "confidence": "single",
+   "sources": [
+    "sahha"
+   ],
+   "start_assumed": false,
+   "end_assumed": false,
+   "source_labels": {
+    "sahha": "jusqu'à 22:00"
+   },
+   "source_ends": {
+    "sahha": "2026-12-12T22:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "marrakech-bab-assalam",
+   "start": "2026-12-12T09:00:00Z",
+   "end": "2026-12-12T22:00:00Z",
+   "kind": "day",
+   "confidence": "single",
+   "sources": [
+    "sahha"
+   ],
+   "start_assumed": false,
+   "end_assumed": false,
+   "source_labels": {
+    "sahha": "jusqu'à 22:00"
+   },
+   "source_ends": {
+    "sahha": "2026-12-12T22:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "marrakech-ben-youssef",
+   "start": "2026-12-12T09:00:00Z",
+   "end": "2026-12-12T22:00:00Z",
+   "kind": "day",
+   "confidence": "single",
+   "sources": [
+    "sahha"
+   ],
+   "start_assumed": false,
+   "end_assumed": false,
+   "source_labels": {
+    "sahha": "jusqu'à 22:00"
+   },
+   "source_ends": {
+    "sahha": "2026-12-12T22:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "marrakech-bennouna",
+   "start": "2026-12-12T11:52:00Z",
+   "end": "2026-12-13T09:00:00Z",
+   "kind": "24h",
+   "confidence": "single",
+   "sources": [
+    "wadifapublic"
+   ],
+   "start_assumed": false,
+   "end_assumed": true,
+   "source_labels": {
+    "wadifapublic": "De garde / Ouverte"
+   },
+   "source_ends": {
+    "wadifapublic": "2026-12-13T09:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "marrakech-bilal",
+   "start": "2026-12-12T09:00:00Z",
+   "end": "2026-12-12T22:00:00Z",
+   "kind": "day",
+   "confidence": "single",
+   "sources": [
+    "sahha"
+   ],
+   "start_assumed": false,
+   "end_assumed": false,
+   "source_labels": {
+    "sahha": "jusqu'à 22:00"
+   },
+   "source_ends": {
+    "sahha": "2026-12-12T22:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "marrakech-borj-ennakhil",
+   "start": "2026-12-12T09:00:00Z",
+   "end": "2026-12-12T22:00:00Z",
+   "kind": "day",
+   "confidence": "single",
+   "sources": [
+    "sahha"
+   ],
+   "start_assumed": false,
+   "end_assumed": false,
+   "source_labels": {
+    "sahha": "jusqu'à 22:00"
+   },
+   "source_ends": {
+    "sahha": "2026-12-12T22:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "marrakech-bouakkaz",
+   "start": "2026-12-12T09:00:00Z",
+   "end": "2026-12-12T22:00:00Z",
+   "kind": "day",
+   "confidence": "single",
+   "sources": [
+    "sahha"
+   ],
+   "start_assumed": false,
+   "end_assumed": false,
+   "source_labels": {
+    "sahha": "jusqu'à 22:00"
+   },
+   "source_ends": {
+    "sahha": "2026-12-12T22:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "marrakech-chahrazade",
+   "start": "2026-12-12T09:00:00Z",
+   "end": "2026-12-12T22:00:00Z",
+   "kind": "day",
+   "confidence": "single",
+   "sources": [
+    "sahha"
+   ],
+   "start_assumed": false,
+   "end_assumed": false,
+   "source_labels": {
+    "sahha": "jusqu'à 22:00"
+   },
+   "source_ends": {
+    "sahha": "2026-12-12T22:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "marrakech-chams-nakhil",
+   "start": "2026-12-12T09:00:00Z",
+   "end": "2026-12-12T22:00:00Z",
+   "kind": "day",
+   "confidence": "single",
+   "sources": [
+    "sahha"
+   ],
+   "start_assumed": false,
+   "end_assumed": false,
+   "source_labels": {
+    "sahha": "jusqu'à 22:00"
+   },
+   "source_ends": {
+    "sahha": "2026-12-12T22:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "marrakech-el-imame-ali",
+   "start": "2026-12-12T11:52:00Z",
+   "end": "2026-12-13T09:00:00Z",
+   "kind": "24h",
+   "confidence": "single",
+   "sources": [
+    "wadifapublic"
+   ],
+   "start_assumed": false,
+   "end_assumed": true,
+   "source_labels": {
+    "wadifapublic": "De garde / Ouverte"
+   },
+   "source_ends": {
+    "wadifapublic": "2026-12-13T09:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "marrakech-el-oued",
+   "start": "2026-12-12T11:52:00Z",
+   "end": "2026-12-13T09:00:00Z",
+   "kind": "24h",
+   "confidence": "single",
+   "sources": [
+    "wadifapublic"
+   ],
+   "start_assumed": false,
+   "end_assumed": true,
+   "source_labels": {
+    "wadifapublic": "De garde / Ouverte"
+   },
+   "source_ends": {
+    "wadifapublic": "2026-12-13T09:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "marrakech-gueliz",
+   "start": "2026-12-12T11:52:00Z",
+   "end": "2026-12-13T09:00:00Z",
+   "kind": "24h",
+   "confidence": "single",
+   "sources": [
+    "wadifapublic"
+   ],
+   "start_assumed": false,
+   "end_assumed": true,
+   "source_labels": {
+    "wadifapublic": "De garde / Ouverte"
+   },
+   "source_ends": {
+    "wadifapublic": "2026-12-13T09:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "marrakech-hamza",
+   "start": "2026-12-12T11:52:00Z",
+   "end": "2026-12-13T09:00:00Z",
+   "kind": "24h",
+   "confidence": "single",
+   "sources": [
+    "wadifapublic"
+   ],
+   "start_assumed": false,
+   "end_assumed": true,
+   "source_labels": {
+    "wadifapublic": "De garde / Ouverte"
+   },
+   "source_ends": {
+    "wadifapublic": "2026-12-13T09:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "marrakech-ismailia",
+   "start": "2026-12-12T11:52:00Z",
+   "end": "2026-12-13T09:00:00Z",
+   "kind": "24h",
+   "confidence": "single",
+   "sources": [
+    "wadifapublic"
+   ],
+   "start_assumed": false,
+   "end_assumed": true,
+   "source_labels": {
+    "wadifapublic": "De garde / Ouverte"
+   },
+   "source_ends": {
+    "wadifapublic": "2026-12-13T09:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "marrakech-kabbadj",
+   "start": "2026-12-12T11:52:00Z",
+   "end": "2026-12-13T09:00:00Z",
+   "kind": "24h",
+   "confidence": "single",
+   "sources": [
+    "wadifapublic"
+   ],
+   "start_assumed": false,
+   "end_assumed": true,
+   "source_labels": {
+    "wadifapublic": "De garde / Ouverte"
+   },
+   "source_ends": {
+    "wadifapublic": "2026-12-13T09:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "marrakech-ksar-el-hamra",
+   "start": "2026-12-12T11:52:00Z",
+   "end": "2026-12-13T09:00:00Z",
+   "kind": "24h",
+   "confidence": "single",
+   "sources": [
+    "wadifapublic"
+   ],
+   "start_assumed": false,
+   "end_assumed": true,
+   "source_labels": {
+    "wadifapublic": "De garde / Ouverte"
+   },
+   "source_ends": {
+    "wadifapublic": "2026-12-13T09:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "marrakech-l-opera",
+   "start": "2026-12-12T11:52:00Z",
+   "end": "2026-12-13T09:00:00Z",
+   "kind": "24h",
+   "confidence": "single",
+   "sources": [
+    "wadifapublic"
+   ],
+   "start_assumed": false,
+   "end_assumed": true,
+   "source_labels": {
+    "wadifapublic": "De garde / Ouverte"
+   },
+   "source_ends": {
+    "wadifapublic": "2026-12-13T09:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "marrakech-lakhili",
+   "start": "2026-12-12T11:52:00Z",
+   "end": "2026-12-13T09:00:00Z",
+   "kind": "24h",
+   "confidence": "single",
+   "sources": [
+    "wadifapublic"
+   ],
+   "start_assumed": false,
+   "end_assumed": true,
+   "source_labels": {
+    "wadifapublic": "De garde / Ouverte"
+   },
+   "source_ends": {
+    "wadifapublic": "2026-12-13T09:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "marrakech-plaza",
+   "start": "2026-12-12T11:52:00Z",
+   "end": "2026-12-13T09:00:00Z",
+   "kind": "24h",
+   "confidence": "single",
+   "sources": [
+    "wadifapublic"
+   ],
+   "start_assumed": false,
+   "end_assumed": true,
+   "source_labels": {
+    "wadifapublic": "De garde / Ouverte"
+   },
+   "source_ends": {
+    "wadifapublic": "2026-12-13T09:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "marrakech-seville",
+   "start": "2026-12-12T11:52:00Z",
+   "end": "2026-12-13T09:00:00Z",
+   "kind": "24h",
+   "confidence": "single",
+   "sources": [
+    "wadifapublic"
+   ],
+   "start_assumed": false,
+   "end_assumed": true,
+   "source_labels": {
+    "wadifapublic": "De garde / Ouverte"
+   },
+   "source_ends": {
+    "wadifapublic": "2026-12-13T09:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "mechraa-bel-ksiri-ibn-sina",
+   "start": "2026-12-11T09:00:00Z",
+   "end": "2026-12-12T09:00:00Z",
+   "kind": "24h",
+   "confidence": "single",
+   "sources": [
+    "sahha"
+   ],
+   "start_assumed": false,
+   "end_assumed": false,
+   "source_labels": {
+    "sahha": "24h/24"
+   },
+   "source_ends": {
+    "sahha": "2026-12-12T09:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "meknes-academie",
+   "start": "2026-12-12T09:00:00Z",
+   "end": "2026-12-13T09:00:00Z",
+   "kind": "24h",
+   "confidence": "single",
+   "sources": [
+    "sahha"
+   ],
+   "start_assumed": false,
+   "end_assumed": false,
+   "source_labels": {
+    "sahha": "24h/24"
+   },
+   "source_ends": {
+    "sahha": "2026-12-13T09:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "meknes-al-moatamid-bn-abad",
+   "start": "2026-12-12T09:00:00Z",
+   "end": "2026-12-13T09:00:00Z",
+   "kind": "24h",
+   "confidence": "single",
+   "sources": [
+    "sahha"
+   ],
+   "start_assumed": false,
+   "end_assumed": false,
+   "source_labels": {
+    "sahha": "24h/24"
+   },
+   "source_ends": {
+    "sahha": "2026-12-13T09:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "meknes-arz-l-atlas",
+   "start": "2026-12-12T11:52:00Z",
+   "end": "2026-12-13T09:00:00Z",
+   "kind": "24h",
+   "confidence": "single",
+   "sources": [
+    "wadifapublic"
+   ],
+   "start_assumed": false,
+   "end_assumed": true,
+   "source_labels": {
+    "wadifapublic": "De garde / Ouverte"
+   },
+   "source_ends": {
+    "wadifapublic": "2026-12-13T09:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "meknes-azir",
+   "start": "2026-12-12T09:00:00Z",
+   "end": "2026-12-13T09:00:00Z",
+   "kind": "24h",
+   "confidence": "single",
+   "sources": [
+    "sahha"
+   ],
+   "start_assumed": false,
+   "end_assumed": false,
+   "source_labels": {
+    "sahha": "24h/24"
+   },
+   "source_ends": {
+    "sahha": "2026-12-13T09:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "meknes-belle-vue",
+   "start": "2026-12-12T11:52:00Z",
+   "end": "2026-12-13T09:00:00Z",
+   "kind": "24h",
+   "confidence": "single",
+   "sources": [
+    "wadifapublic"
+   ],
+   "start_assumed": false,
+   "end_assumed": true,
+   "source_labels": {
+    "wadifapublic": "De garde / Ouverte"
+   },
+   "source_ends": {
+    "wadifapublic": "2026-12-13T09:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "meknes-ben-bouziane",
+   "start": "2026-12-12T11:52:00Z",
+   "end": "2026-12-13T09:00:00Z",
+   "kind": "24h",
+   "confidence": "single",
+   "sources": [
+    "wadifapublic"
+   ],
+   "start_assumed": false,
+   "end_assumed": true,
+   "source_labels": {
+    "wadifapublic": "De garde / Ouverte"
+   },
+   "source_ends": {
+    "wadifapublic": "2026-12-13T09:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "meknes-borj",
+   "start": "2026-12-12T11:52:00Z",
+   "end": "2026-12-13T09:00:00Z",
+   "kind": "24h",
+   "confidence": "single",
+   "sources": [
+    "wadifapublic"
+   ],
+   "start_assumed": false,
+   "end_assumed": true,
+   "source_labels": {
+    "wadifapublic": "De garde / Ouverte"
+   },
+   "source_ends": {
+    "wadifapublic": "2026-12-13T09:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "meknes-chbicheb",
+   "start": "2026-12-12T09:00:00Z",
+   "end": "2026-12-13T09:00:00Z",
+   "kind": "24h",
+   "confidence": "single",
+   "sources": [
+    "sahha"
+   ],
+   "start_assumed": false,
+   "end_assumed": false,
+   "source_labels": {
+    "sahha": "24h/24"
+   },
+   "source_ends": {
+    "sahha": "2026-12-13T09:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "meknes-elamal",
+   "start": "2026-12-12T11:52:00Z",
+   "end": "2026-12-13T09:00:00Z",
+   "kind": "24h",
+   "confidence": "single",
+   "sources": [
+    "wadifapublic"
+   ],
+   "start_assumed": false,
+   "end_assumed": true,
+   "source_labels": {
+    "wadifapublic": "De garde / Ouverte"
+   },
+   "source_ends": {
+    "wadifapublic": "2026-12-13T09:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "meknes-jawharat-al-bassatine",
+   "start": "2026-12-12T11:52:00Z",
+   "end": "2026-12-13T09:00:00Z",
+   "kind": "24h",
+   "confidence": "single",
+   "sources": [
+    "wadifapublic"
+   ],
+   "start_assumed": false,
+   "end_assumed": true,
+   "source_labels": {
+    "wadifapublic": "De garde / Ouverte"
+   },
+   "source_ends": {
+    "wadifapublic": "2026-12-13T09:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "meknes-saadi",
+   "start": "2026-12-11T11:00:00Z",
+   "end": "2026-12-12T11:00:00Z",
+   "kind": "24h",
+   "confidence": "single",
+   "sources": [
+    "sahha"
+   ],
+   "start_assumed": false,
+   "end_assumed": false,
+   "source_labels": {
+    "sahha": "24h/24"
+   },
+   "source_ends": {
+    "sahha": "2026-12-12T11:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "meknes-sarameto",
+   "start": "2026-12-12T11:52:00Z",
+   "end": "2026-12-13T09:00:00Z",
+   "kind": "24h",
+   "confidence": "single",
+   "sources": [
+    "wadifapublic"
+   ],
+   "start_assumed": false,
+   "end_assumed": true,
+   "source_labels": {
+    "wadifapublic": "De garde / Ouverte"
+   },
+   "source_ends": {
+    "wadifapublic": "2026-12-13T09:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "meknes-saramito",
+   "start": "2026-12-11T11:00:00Z",
+   "end": "2026-12-12T11:00:00Z",
+   "kind": "24h",
+   "confidence": "single",
+   "sources": [
+    "sahha"
+   ],
+   "start_assumed": false,
+   "end_assumed": false,
+   "source_labels": {
+    "sahha": "24h/24"
+   },
+   "source_ends": {
+    "sahha": "2026-12-12T11:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "meknes-zahir",
+   "start": "2026-12-12T09:00:00Z",
+   "end": "2026-12-13T09:00:00Z",
+   "kind": "24h",
+   "confidence": "single",
+   "sources": [
+    "sahha"
+   ],
+   "start_assumed": false,
+   "end_assumed": false,
+   "source_labels": {
+    "sahha": "24h/24"
+   },
+   "source_ends": {
+    "sahha": "2026-12-13T09:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "meknes-zerktouni",
+   "start": "2026-12-12T11:52:00Z",
+   "end": "2026-12-13T09:00:00Z",
+   "kind": "24h",
+   "confidence": "single",
+   "sources": [
+    "wadifapublic"
+   ],
+   "start_assumed": false,
+   "end_assumed": true,
+   "source_labels": {
+    "wadifapublic": "De garde / Ouverte"
+   },
+   "source_ends": {
+    "wadifapublic": "2026-12-13T09:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "mohammedia-al-hamd",
+   "start": "2026-12-12T08:00:00Z",
+   "end": "2026-12-12T23:00:00Z",
+   "kind": "day",
+   "confidence": "single",
+   "sources": [
+    "sahha"
+   ],
+   "start_assumed": false,
+   "end_assumed": false,
+   "source_labels": {
+    "sahha": "jusqu'à 23:00"
+   },
+   "source_ends": {
+    "sahha": "2026-12-12T23:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "mohammedia-almoqawama",
+   "start": "2026-12-12T08:00:00Z",
+   "end": "2026-12-12T23:00:00Z",
+   "kind": "day",
+   "confidence": "single",
+   "sources": [
+    "sahha"
+   ],
+   "start_assumed": false,
+   "end_assumed": false,
+   "source_labels": {
+    "sahha": "jusqu'à 23:00"
+   },
+   "source_ends": {
+    "sahha": "2026-12-12T23:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "mohammedia-almouna",
+   "start": "2026-12-12T08:00:00Z",
+   "end": "2026-12-12T23:00:00Z",
+   "kind": "day",
+   "confidence": "single",
+   "sources": [
+    "sahha"
+   ],
+   "start_assumed": false,
+   "end_assumed": false,
+   "source_labels": {
+    "sahha": "jusqu'à 23:00"
+   },
+   "source_ends": {
+    "sahha": "2026-12-12T23:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "mohammedia-el-hassania",
+   "start": "2026-12-12T08:00:00Z",
+   "end": "2026-12-12T23:00:00Z",
+   "kind": "day",
+   "confidence": "single",
+   "sources": [
+    "sahha"
+   ],
+   "start_assumed": false,
+   "end_assumed": false,
+   "source_labels": {
+    "sahha": "jusqu'à 23:00"
+   },
+   "source_ends": {
+    "sahha": "2026-12-12T23:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "mohammedia-eljoulane",
+   "start": "2026-12-12T08:00:00Z",
+   "end": "2026-12-12T23:00:00Z",
+   "kind": "day",
+   "confidence": "single",
+   "sources": [
+    "sahha"
+   ],
+   "start_assumed": false,
+   "end_assumed": false,
+   "source_labels": {
+    "sahha": "jusqu'à 23:00"
+   },
+   "source_ends": {
+    "sahha": "2026-12-12T23:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "mohammedia-essaada",
+   "start": "2026-12-12T08:00:00Z",
+   "end": "2026-12-12T23:00:00Z",
+   "kind": "day",
+   "confidence": "single",
+   "sources": [
+    "sahha"
+   ],
+   "start_assumed": false,
+   "end_assumed": false,
+   "source_labels": {
+    "sahha": "jusqu'à 23:00"
+   },
+   "source_ends": {
+    "sahha": "2026-12-12T23:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "mohammedia-hamza",
+   "start": "2026-12-12T08:00:00Z",
+   "end": "2026-12-12T23:00:00Z",
+   "kind": "day",
+   "confidence": "single",
+   "sources": [
+    "sahha"
+   ],
+   "start_assumed": false,
+   "end_assumed": false,
+   "source_labels": {
+    "sahha": "jusqu'à 23:00"
+   },
+   "source_ends": {
+    "sahha": "2026-12-12T23:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "mohammedia-mohammedia",
+   "start": "2026-12-12T08:00:00Z",
+   "end": "2026-12-12T23:00:00Z",
+   "kind": "day",
+   "confidence": "single",
+   "sources": [
+    "sahha"
+   ],
+   "start_assumed": false,
+   "end_assumed": false,
+   "source_labels": {
+    "sahha": "jusqu'à 23:00"
+   },
+   "source_ends": {
+    "sahha": "2026-12-12T23:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "mohammedia-nour",
+   "start": "2026-12-12T08:00:00Z",
+   "end": "2026-12-12T20:00:00Z",
+   "kind": "day",
+   "confidence": "single",
+   "sources": [
+    "sahha"
+   ],
+   "start_assumed": false,
+   "end_assumed": false,
+   "source_labels": {
+    "sahha": "jusqu'à 20:00"
+   },
+   "source_ends": {
+    "sahha": "2026-12-12T20:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "mrirt-centrale-l-039-atlas",
+   "start": "2026-12-11T21:00:00Z",
+   "end": "2026-12-12T09:00:00Z",
+   "kind": "night",
+   "confidence": "single",
+   "sources": [
+    "sahha"
+   ],
+   "start_assumed": false,
+   "end_assumed": false,
+   "source_labels": {
+    "sahha": "24h/24"
+   },
+   "source_ends": {
+    "sahha": "2026-12-12T09:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "nador-alikhlass",
+   "start": "2026-12-11T09:00:00Z",
+   "end": "2026-12-12T09:00:00Z",
+   "kind": "24h",
+   "confidence": "single",
+   "sources": [
+    "sahha"
+   ],
+   "start_assumed": false,
+   "end_assumed": false,
+   "source_labels": {
+    "sahha": "24h/24"
+   },
+   "source_ends": {
+    "sahha": "2026-12-12T09:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "nador-almahatta",
+   "start": "2026-12-11T09:00:00Z",
+   "end": "2026-12-12T09:00:00Z",
+   "kind": "24h",
+   "confidence": "single",
+   "sources": [
+    "sahha"
+   ],
+   "start_assumed": false,
+   "end_assumed": false,
+   "source_labels": {
+    "sahha": "24h/24"
+   },
+   "source_ends": {
+    "sahha": "2026-12-12T09:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "nador-cote",
+   "start": "2026-12-11T09:00:00Z",
+   "end": "2026-12-12T09:00:00Z",
+   "kind": "24h",
+   "confidence": "single",
+   "sources": [
+    "sahha"
+   ],
+   "start_assumed": false,
+   "end_assumed": false,
+   "source_labels": {
+    "sahha": "24h/24"
+   },
+   "source_ends": {
+    "sahha": "2026-12-12T09:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "nador-elmorabit",
+   "start": "2026-12-11T09:00:00Z",
+   "end": "2026-12-12T09:00:00Z",
+   "kind": "24h",
+   "confidence": "single",
+   "sources": [
+    "sahha"
+   ],
+   "start_assumed": false,
+   "end_assumed": false,
+   "source_labels": {
+    "sahha": "24h/24"
+   },
+   "source_ends": {
+    "sahha": "2026-12-12T09:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "nador-jaadar",
+   "start": "2026-12-11T09:00:00Z",
+   "end": "2026-12-12T09:00:00Z",
+   "kind": "24h",
+   "confidence": "single",
+   "sources": [
+    "sahha"
+   ],
+   "start_assumed": false,
+   "end_assumed": false,
+   "source_labels": {
+    "sahha": "24h/24"
+   },
+   "source_ends": {
+    "sahha": "2026-12-12T09:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "nador-nouvelle",
+   "start": "2026-12-11T09:00:00Z",
+   "end": "2026-12-12T09:00:00Z",
+   "kind": "24h",
+   "confidence": "single",
+   "sources": [
+    "sahha"
+   ],
+   "start_assumed": false,
+   "end_assumed": false,
+   "source_labels": {
+    "sahha": "24h/24"
+   },
+   "source_ends": {
+    "sahha": "2026-12-12T09:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "nador-tanouti",
+   "start": "2026-12-11T09:00:00Z",
+   "end": "2026-12-12T09:00:00Z",
+   "kind": "24h",
+   "confidence": "single",
+   "sources": [
+    "sahha"
+   ],
+   "start_assumed": false,
+   "end_assumed": false,
+   "source_labels": {
+    "sahha": "24h/24"
+   },
+   "source_ends": {
+    "sahha": "2026-12-12T09:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "nador-taouima",
+   "start": "2026-12-11T09:00:00Z",
+   "end": "2026-12-12T09:00:00Z",
+   "kind": "24h",
+   "confidence": "single",
+   "sources": [
+    "sahha"
+   ],
+   "start_assumed": false,
+   "end_assumed": false,
+   "source_labels": {
+    "sahha": "24h/24"
+   },
+   "source_ends": {
+    "sahha": "2026-12-12T09:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "ouarzazate-tassoumaate",
+   "start": "2026-12-11T21:00:00Z",
+   "end": "2026-12-12T09:00:00Z",
+   "kind": "night",
+   "confidence": "single",
+   "sources": [
+    "sahha"
+   ],
+   "start_assumed": false,
+   "end_assumed": false,
+   "source_labels": {
+    "sahha": "24h/24"
+   },
+   "source_ends": {
+    "sahha": "2026-12-12T09:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "oued-zem-al-boustane",
+   "start": "2026-12-12T11:52:00Z",
+   "end": "2026-12-13T09:00:00Z",
+   "kind": "24h",
+   "confidence": "single",
+   "sources": [
+    "wadifapublic"
+   ],
+   "start_assumed": false,
+   "end_assumed": true,
+   "source_labels": {
+    "wadifapublic": "De garde / Ouverte"
+   },
+   "source_ends": {
+    "wadifapublic": "2026-12-13T09:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "oued-zem-al-kheir",
+   "start": "2026-12-11T09:00:00Z",
+   "end": "2026-12-12T09:00:00Z",
+   "kind": "24h",
+   "confidence": "single",
+   "sources": [
+    "sahha"
+   ],
+   "start_assumed": false,
+   "end_assumed": false,
+   "source_labels": {
+    "sahha": "24h/24"
+   },
+   "source_ends": {
+    "sahha": "2026-12-12T09:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "oujda-ahmed",
+   "start": "2026-12-11T09:00:00Z",
+   "end": "2026-12-12T09:00:00Z",
+   "kind": "24h",
+   "confidence": "single",
+   "sources": [
+    "sahha"
+   ],
+   "start_assumed": false,
+   "end_assumed": false,
+   "source_labels": {
+    "sahha": "24h/24"
+   },
+   "source_ends": {
+    "sahha": "2026-12-12T09:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "oujda-al-irchad",
+   "start": "2026-12-11T09:00:00Z",
+   "end": "2026-12-12T09:00:00Z",
+   "kind": "24h",
+   "confidence": "single",
+   "sources": [
+    "sahha"
+   ],
+   "start_assumed": false,
+   "end_assumed": false,
+   "source_labels": {
+    "sahha": "24h/24"
+   },
+   "source_ends": {
+    "sahha": "2026-12-12T09:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "oujda-al-manar",
+   "start": "2026-12-12T11:52:00Z",
+   "end": "2026-12-13T09:00:00Z",
+   "kind": "24h",
+   "confidence": "confirmed",
+   "sources": [
+    "lematin",
+    "wadifapublic"
+   ],
+   "start_assumed": false,
+   "end_assumed": true,
+   "source_labels": {
+    "lematin": "Garde 24/24",
+    "wadifapublic": "De garde / Ouverte"
+   },
+   "source_ends": {
+    "lematin": "2026-12-13T09:00:00Z",
+    "wadifapublic": "2026-12-13T09:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "oujda-almaksam",
+   "start": "2026-12-11T09:00:00Z",
+   "end": "2026-12-12T09:00:00Z",
+   "kind": "24h",
+   "confidence": "single",
+   "sources": [
+    "sahha"
+   ],
+   "start_assumed": false,
+   "end_assumed": false,
+   "source_labels": {
+    "sahha": "24h/24"
+   },
+   "source_ends": {
+    "sahha": "2026-12-12T09:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "oujda-c-h-u-oujda",
+   "start": "2026-12-11T09:00:00Z",
+   "end": "2026-12-12T09:00:00Z",
+   "kind": "24h",
+   "confidence": "single",
+   "sources": [
+    "sahha"
+   ],
+   "start_assumed": false,
+   "end_assumed": false,
+   "source_labels": {
+    "sahha": "24h/24"
+   },
+   "source_ends": {
+    "sahha": "2026-12-12T09:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "oujda-dounia",
+   "start": "2026-12-11T09:00:00Z",
+   "end": "2026-12-12T09:00:00Z",
+   "kind": "24h",
+   "confidence": "single",
+   "sources": [
+    "sahha"
+   ],
+   "start_assumed": false,
+   "end_assumed": false,
+   "source_labels": {
+    "sahha": "24h/24"
+   },
+   "source_ends": {
+    "sahha": "2026-12-12T09:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "oujda-elachouri-stade-d-honneur",
+   "start": "2026-12-11T09:00:00Z",
+   "end": "2026-12-12T09:00:00Z",
+   "kind": "24h",
+   "confidence": "single",
+   "sources": [
+    "sahha"
+   ],
+   "start_assumed": false,
+   "end_assumed": false,
+   "source_labels": {
+    "sahha": "24h/24"
+   },
+   "source_ends": {
+    "sahha": "2026-12-12T09:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "oujda-essaada",
+   "start": "2026-12-12T11:52:00Z",
+   "end": "2026-12-13T09:00:00Z",
+   "kind": "24h",
+   "confidence": "confirmed",
+   "sources": [
+    "lematin",
+    "wadifapublic"
+   ],
+   "start_assumed": false,
+   "end_assumed": true,
+   "source_labels": {
+    "lematin": "Garde 24/24",
+    "wadifapublic": "De garde / Ouverte"
+   },
+   "source_ends": {
+    "lematin": "2026-12-13T09:00:00Z",
+    "wadifapublic": "2026-12-13T09:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "oujda-nil",
+   "start": "2026-12-12T11:52:00Z",
+   "end": "2026-12-13T09:00:00Z",
+   "kind": "24h",
+   "confidence": "confirmed",
+   "sources": [
+    "lematin",
+    "wadifapublic"
+   ],
+   "start_assumed": false,
+   "end_assumed": true,
+   "source_labels": {
+    "lematin": "Garde 24/24",
+    "wadifapublic": "De garde / Ouverte"
+   },
+   "source_ends": {
+    "lematin": "2026-12-13T09:00:00Z",
+    "wadifapublic": "2026-12-13T09:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "oujda-parc",
+   "start": "2026-12-11T09:00:00Z",
+   "end": "2026-12-12T09:00:00Z",
+   "kind": "24h",
+   "confidence": "single",
+   "sources": [
+    "sahha"
+   ],
+   "start_assumed": false,
+   "end_assumed": false,
+   "source_labels": {
+    "sahha": "24h/24"
+   },
+   "source_ends": {
+    "sahha": "2026-12-12T09:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "oujda-principale",
+   "start": "2026-12-12T11:52:00Z",
+   "end": "2026-12-13T09:00:00Z",
+   "kind": "24h",
+   "confidence": "confirmed",
+   "sources": [
+    "lematin",
+    "wadifapublic"
+   ],
+   "start_assumed": false,
+   "end_assumed": true,
+   "source_labels": {
+    "lematin": "Garde 24/24",
+    "wadifapublic": "De garde / Ouverte"
+   },
+   "source_ends": {
+    "lematin": "2026-12-13T09:00:00Z",
+    "wadifapublic": "2026-12-13T09:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "oujda-route-bouchtat",
+   "start": "2026-12-12T11:52:00Z",
+   "end": "2026-12-13T09:00:00Z",
+   "kind": "24h",
+   "confidence": "confirmed",
+   "sources": [
+    "lematin",
+    "wadifapublic"
+   ],
+   "start_assumed": false,
+   "end_assumed": true,
+   "source_labels": {
+    "lematin": "Garde 24/24",
+    "wadifapublic": "De garde / Ouverte"
+   },
+   "source_ends": {
+    "lematin": "2026-12-13T09:00:00Z",
+    "wadifapublic": "2026-12-13T09:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "rabat-al-bouchra",
+   "start": "2026-12-12T09:00:00Z",
+   "end": "2026-12-12T21:00:00Z",
+   "kind": "day",
+   "confidence": "conflict",
+   "sources": [
+    "guidepharmacies",
+    "sahha"
+   ],
+   "start_assumed": false,
+   "end_assumed": false,
+   "source_labels": {
+    "guidepharmacies": "Yacoub El Mansour (9h à 00h00)",
+    "sahha": "jusqu'à 21:00"
+   },
+   "source_ends": {
+    "guidepharmacies": "2026-12-13T00:00:00Z",
+    "sahha": "2026-12-12T21:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "rabat-al-khair",
+   "start": "2026-12-12T09:00:00Z",
+   "end": "2026-12-12T21:00:00Z",
+   "kind": "day",
+   "confidence": "conflict",
+   "sources": [
+    "guidepharmacies",
+    "sahha"
+   ],
+   "start_assumed": false,
+   "end_assumed": false,
+   "source_labels": {
+    "guidepharmacies": "Yacoub El Mansour (9h à 00h00)",
+    "sahha": "jusqu'à 21:00"
+   },
+   "source_ends": {
+    "guidepharmacies": "2026-12-13T00:00:00Z",
+    "sahha": "2026-12-12T21:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "rabat-attannoub",
+   "start": "2026-12-12T09:00:00Z",
+   "end": "2026-12-13T09:00:00Z",
+   "kind": "24h",
+   "confidence": "confirmed",
+   "sources": [
+    "guidepharmacies",
+    "lematin",
+    "sahha"
+   ],
+   "start_assumed": false,
+   "end_assumed": false,
+   "source_labels": {
+    "guidepharmacies": "Hay Riad 24h/24h",
+    "lematin": "Garde 24/24",
+    "sahha": "24h/24"
+   },
+   "source_ends": {
+    "guidepharmacies": "2026-12-14T09:00:00Z",
+    "lematin": "2026-12-13T09:00:00Z",
+    "sahha": "2026-12-13T09:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "rabat-berbich",
+   "start": "2026-12-12T09:00:00Z",
+   "end": "2026-12-12T23:00:00Z",
+   "kind": "day",
+   "confidence": "conflict",
+   "sources": [
+    "guidepharmacies",
+    "lematin",
+    "sahha"
+   ],
+   "start_assumed": false,
+   "end_assumed": true,
+   "source_labels": {
+    "guidepharmacies": "Ocean-Orangers (9h à 00h00)",
+    "lematin": "Garde De Jour",
+    "sahha": "24h/24"
+   },
+   "source_ends": {
+    "guidepharmacies": "2026-12-14T00:00:00Z",
+    "lematin": "2026-12-12T23:00:00Z",
+    "sahha": "2026-12-13T09:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "rabat-c-h-u",
+   "start": "2026-12-12T09:00:00Z",
+   "end": "2026-12-13T09:00:00Z",
+   "kind": "24h",
+   "confidence": "confirmed",
+   "sources": [
+    "guidepharmacies",
+    "lematin",
+    "sahha"
+   ],
+   "start_assumed": false,
+   "end_assumed": false,
+   "source_labels": {
+    "guidepharmacies": "Agdal 24h/24h",
+    "lematin": "Garde 24/24",
+    "sahha": "24h/24"
+   },
+   "source_ends": {
+    "guidepharmacies": "2026-12-14T09:00:00Z",
+    "lematin": "2026-12-13T09:00:00Z",
+    "sahha": "2026-12-13T09:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "rabat-el-manzeh-al-manal",
+   "start": "2026-12-12T09:00:00Z",
+   "end": "2026-12-13T09:00:00Z",
+   "kind": "24h",
+   "confidence": "confirmed",
+   "sources": [
+    "guidepharmacies",
+    "lematin",
+    "sahha"
+   ],
+   "start_assumed": false,
+   "end_assumed": false,
+   "source_labels": {
+    "guidepharmacies": "Takadoum & Souissi (24h/24h)",
+    "lematin": "Garde 24/24",
+    "sahha": "24h/24"
+   },
+   "source_ends": {
+    "guidepharmacies": "2026-12-14T09:00:00Z",
+    "lematin": "2026-12-13T09:00:00Z",
+    "sahha": "2026-12-13T09:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "rabat-gare-agdal",
+   "start": "2026-12-12T11:52:00Z",
+   "end": "2026-12-13T09:00:00Z",
+   "kind": "24h",
+   "confidence": "single",
+   "sources": [
+    "wadifapublic"
+   ],
+   "start_assumed": false,
+   "end_assumed": true,
+   "source_labels": {
+    "wadifapublic": "De garde / Ouverte"
+   },
+   "source_ends": {
+    "wadifapublic": "2026-12-13T09:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "rabat-hay-el-fath",
+   "start": "2026-12-12T09:00:00Z",
+   "end": "2026-12-13T09:00:00Z",
+   "kind": "24h",
+   "confidence": "conflict",
+   "sources": [
+    "guidepharmacies",
+    "sahha"
+   ],
+   "start_assumed": false,
+   "end_assumed": false,
+   "source_labels": {
+    "guidepharmacies": "Yacoub El Mansour (9h à 00h00)",
+    "sahha": "24h/24"
+   },
+   "source_ends": {
+    "guidepharmacies": "2026-12-14T00:00:00Z",
+    "sahha": "2026-12-13T09:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "rabat-ibn-rochd",
+   "start": "2026-12-12T11:52:00Z",
+   "end": "2026-12-13T09:00:00Z",
+   "kind": "24h",
+   "confidence": "single",
+   "sources": [
+    "wadifapublic"
+   ],
+   "start_assumed": false,
+   "end_assumed": true,
+   "source_labels": {
+    "wadifapublic": "De garde / Ouverte"
+   },
+   "source_ends": {
+    "wadifapublic": "2026-12-13T09:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "rabat-l-ocean",
+   "start": "2026-12-12T09:00:00Z",
+   "end": "2026-12-12T21:00:00Z",
+   "kind": "day",
+   "confidence": "conflict",
+   "sources": [
+    "guidepharmacies",
+    "lematin",
+    "sahha"
+   ],
+   "start_assumed": false,
+   "end_assumed": false,
+   "source_labels": {
+    "guidepharmacies": "Akkari-Ocean (9h à 00h00)",
+    "lematin": "Garde De Jour",
+    "sahha": "jusqu'à 21:00"
+   },
+   "source_ends": {
+    "guidepharmacies": "2026-12-13T00:00:00Z",
+    "lematin": "2026-12-12T23:00:00Z",
+    "sahha": "2026-12-12T21:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "rabat-marassa",
+   "start": "2026-12-12T11:52:00Z",
+   "end": "2026-12-13T09:00:00Z",
+   "kind": "24h",
+   "confidence": "single",
+   "sources": [
+    "wadifapublic"
+   ],
+   "start_assumed": false,
+   "end_assumed": true,
+   "source_labels": {
+    "wadifapublic": "De garde / Ouverte"
+   },
+   "source_ends": {
+    "wadifapublic": "2026-12-13T09:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "rabat-normale",
+   "start": "2026-12-12T09:00:00Z",
+   "end": "2026-12-12T21:00:00Z",
+   "kind": "day",
+   "confidence": "conflict",
+   "sources": [
+    "guidepharmacies",
+    "lematin",
+    "sahha"
+   ],
+   "start_assumed": false,
+   "end_assumed": false,
+   "source_labels": {
+    "guidepharmacies": "Centre Ville (9h à 00h00)",
+    "lematin": "Garde De Jour",
+    "sahha": "jusqu'à 21:00"
+   },
+   "source_ends": {
+    "guidepharmacies": "2026-12-13T00:00:00Z",
+    "lematin": "2026-12-12T23:00:00Z",
+    "sahha": "2026-12-12T21:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "rabat-oudayas",
+   "start": "2026-12-12T09:00:00Z",
+   "end": "2026-12-12T21:00:00Z",
+   "kind": "day",
+   "confidence": "conflict",
+   "sources": [
+    "guidepharmacies",
+    "lematin",
+    "sahha"
+   ],
+   "start_assumed": false,
+   "end_assumed": false,
+   "source_labels": {
+    "guidepharmacies": "Medina (9h à 22h30)",
+    "lematin": "Garde De Jour",
+    "sahha": "jusqu'à 21:00"
+   },
+   "source_ends": {
+    "guidepharmacies": "2026-12-12T22:30:00Z",
+    "lematin": "2026-12-12T23:00:00Z",
+    "sahha": "2026-12-12T21:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "rabat-peupliers",
+   "start": "2026-12-12T11:52:00Z",
+   "end": "2026-12-13T09:00:00Z",
+   "kind": "24h",
+   "confidence": "single",
+   "sources": [
+    "wadifapublic"
+   ],
+   "start_assumed": false,
+   "end_assumed": true,
+   "source_labels": {
+    "wadifapublic": "De garde / Ouverte"
+   },
+   "source_ends": {
+    "wadifapublic": "2026-12-13T09:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "safi-abc",
+   "start": "2026-12-12T11:52:00Z",
+   "end": "2026-12-13T09:00:00Z",
+   "kind": "24h",
+   "confidence": "single",
+   "sources": [
+    "wadifapublic"
+   ],
+   "start_assumed": false,
+   "end_assumed": true,
+   "source_labels": {
+    "wadifapublic": "De garde / Ouverte"
+   },
+   "source_ends": {
+    "wadifapublic": "2026-12-13T09:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "safi-al-kasr",
+   "start": "2026-12-12T11:52:00Z",
+   "end": "2026-12-13T09:00:00Z",
+   "kind": "24h",
+   "confidence": "single",
+   "sources": [
+    "wadifapublic"
+   ],
+   "start_assumed": false,
+   "end_assumed": true,
+   "source_labels": {
+    "wadifapublic": "De garde / Ouverte"
+   },
+   "source_ends": {
+    "wadifapublic": "2026-12-13T09:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "safi-corse",
+   "start": "2026-12-12T11:52:00Z",
+   "end": "2026-12-13T09:00:00Z",
+   "kind": "24h",
+   "confidence": "single",
+   "sources": [
+    "wadifapublic"
+   ],
+   "start_assumed": false,
+   "end_assumed": true,
+   "source_labels": {
+    "wadifapublic": "De garde / Ouverte"
+   },
+   "source_ends": {
+    "wadifapublic": "2026-12-13T09:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "sale-al-aqsa",
+   "start": "2026-12-12T09:00:00Z",
+   "end": "2026-12-12T21:00:00Z",
+   "kind": "day",
+   "confidence": "conflict",
+   "sources": [
+    "guidepharmacies",
+    "sahha"
+   ],
+   "start_assumed": false,
+   "end_assumed": false,
+   "source_labels": {
+    "guidepharmacies": "Sala El Jadida (24h/24h)",
+    "sahha": "jusqu'à 21:00"
+   },
+   "source_ends": {
+    "guidepharmacies": "2026-12-13T00:00:00Z",
+    "sahha": "2026-12-12T21:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "sale-al-jadida-al-andaloussia",
+   "start": "2026-12-12T11:52:00Z",
+   "end": "2026-12-13T09:00:00Z",
+   "kind": "24h",
+   "confidence": "single",
+   "sources": [
+    "wadifapublic"
+   ],
+   "start_assumed": false,
+   "end_assumed": true,
+   "source_labels": {
+    "wadifapublic": "De garde / Ouverte"
+   },
+   "source_ends": {
+    "wadifapublic": "2026-12-13T09:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "sale-al-wassat",
+   "start": "2026-12-12T11:52:00Z",
+   "end": "2026-12-13T09:00:00Z",
+   "kind": "24h",
+   "confidence": "single",
+   "sources": [
+    "wadifapublic"
+   ],
+   "start_assumed": false,
+   "end_assumed": true,
+   "source_labels": {
+    "wadifapublic": "De garde / Ouverte"
+   },
+   "source_ends": {
+    "wadifapublic": "2026-12-13T09:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "sale-alhamd",
+   "start": "2026-12-12T11:52:00Z",
+   "end": "2026-12-13T09:00:00Z",
+   "kind": "24h",
+   "confidence": "single",
+   "sources": [
+    "wadifapublic"
+   ],
+   "start_assumed": false,
+   "end_assumed": true,
+   "source_labels": {
+    "wadifapublic": "De garde / Ouverte"
+   },
+   "source_ends": {
+    "wadifapublic": "2026-12-13T09:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "sale-atrassi",
+   "start": "2026-12-12T11:52:00Z",
+   "end": "2026-12-13T09:00:00Z",
+   "kind": "24h",
+   "confidence": "single",
+   "sources": [
+    "wadifapublic"
+   ],
+   "start_assumed": false,
+   "end_assumed": true,
+   "source_labels": {
+    "wadifapublic": "De garde / Ouverte"
+   },
+   "source_ends": {
+    "wadifapublic": "2026-12-13T09:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "sale-el-menzeh",
+   "start": "2026-12-12T09:00:00Z",
+   "end": "2026-12-12T21:00:00Z",
+   "kind": "day",
+   "confidence": "conflict",
+   "sources": [
+    "guidepharmacies",
+    "sahha"
+   ],
+   "start_assumed": false,
+   "end_assumed": false,
+   "source_labels": {
+    "guidepharmacies": "Bettana (9h à 00h00)",
+    "sahha": "jusqu'à 21:00"
+   },
+   "source_ends": {
+    "guidepharmacies": "2026-12-13T00:00:00Z",
+    "sahha": "2026-12-12T21:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "sale-ikram",
+   "start": "2026-12-12T09:00:00Z",
+   "end": "2026-12-13T09:00:00Z",
+   "kind": "24h",
+   "confidence": "confirmed",
+   "sources": [
+    "guidepharmacies",
+    "sahha"
+   ],
+   "start_assumed": false,
+   "end_assumed": false,
+   "source_labels": {
+    "guidepharmacies": "Hay Essalam 24h/24h",
+    "sahha": "24h/24"
+   },
+   "source_ends": {
+    "guidepharmacies": "2026-12-14T09:00:00Z",
+    "sahha": "2026-12-13T09:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "sefrou-centrale",
+   "start": "2026-12-11T21:00:00Z",
+   "end": "2026-12-12T09:00:00Z",
+   "kind": "night",
+   "confidence": "single",
+   "sources": [
+    "sahha"
+   ],
+   "start_assumed": false,
+   "end_assumed": false,
+   "source_labels": {
+    "sahha": "24h/24"
+   },
+   "source_ends": {
+    "sahha": "2026-12-12T09:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "sefrou-el-masjid",
+   "start": "2026-12-11T21:00:00Z",
+   "end": "2026-12-12T09:00:00Z",
+   "kind": "night",
+   "confidence": "single",
+   "sources": [
+    "sahha"
+   ],
+   "start_assumed": false,
+   "end_assumed": false,
+   "source_labels": {
+    "sahha": "24h/24"
+   },
+   "source_ends": {
+    "sahha": "2026-12-12T09:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "selouane-alosra",
+   "start": "2026-12-11T09:00:00Z",
+   "end": "2026-12-12T09:00:00Z",
+   "kind": "24h",
+   "confidence": "single",
+   "sources": [
+    "sahha"
+   ],
+   "start_assumed": false,
+   "end_assumed": false,
+   "source_labels": {
+    "sahha": "24h/24"
+   },
+   "source_ends": {
+    "sahha": "2026-12-12T09:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "selouane-el-chouhada",
+   "start": "2026-12-11T09:00:00Z",
+   "end": "2026-12-12T09:00:00Z",
+   "kind": "24h",
+   "confidence": "single",
+   "sources": [
+    "sahha"
+   ],
+   "start_assumed": false,
+   "end_assumed": false,
+   "source_labels": {
+    "sahha": "24h/24"
+   },
+   "source_ends": {
+    "sahha": "2026-12-12T09:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "settat-24-heures",
+   "start": "2026-12-11T09:00:00Z",
+   "end": "2026-12-12T09:00:00Z",
+   "kind": "24h",
+   "confidence": "single",
+   "sources": [
+    "sahha"
+   ],
+   "start_assumed": false,
+   "end_assumed": false,
+   "source_labels": {
+    "sahha": "24h/24"
+   },
+   "source_ends": {
+    "sahha": "2026-12-12T09:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "settat-el-hilal",
+   "start": "2026-12-12T11:52:00Z",
+   "end": "2026-12-13T09:00:00Z",
+   "kind": "24h",
+   "confidence": "single",
+   "sources": [
+    "wadifapublic"
+   ],
+   "start_assumed": false,
+   "end_assumed": true,
+   "source_labels": {
+    "wadifapublic": "De garde / Ouverte"
+   },
+   "source_ends": {
+    "wadifapublic": "2026-12-13T09:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "settat-ghizouane",
+   "start": "2026-12-11T09:00:00Z",
+   "end": "2026-12-12T09:00:00Z",
+   "kind": "24h",
+   "confidence": "single",
+   "sources": [
+    "sahha"
+   ],
+   "start_assumed": false,
+   "end_assumed": false,
+   "source_labels": {
+    "sahha": "24h/24"
+   },
+   "source_ends": {
+    "sahha": "2026-12-12T09:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "settat-h24",
+   "start": "2026-12-12T11:52:00Z",
+   "end": "2026-12-13T09:00:00Z",
+   "kind": "24h",
+   "confidence": "single",
+   "sources": [
+    "wadifapublic"
+   ],
+   "start_assumed": false,
+   "end_assumed": true,
+   "source_labels": {
+    "wadifapublic": "De garde / Ouverte"
+   },
+   "source_ends": {
+    "wadifapublic": "2026-12-13T09:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "settat-ibn-sina",
+   "start": "2026-12-12T11:52:00Z",
+   "end": "2026-12-13T09:00:00Z",
+   "kind": "24h",
+   "confidence": "single",
+   "sources": [
+    "wadifapublic"
+   ],
+   "start_assumed": false,
+   "end_assumed": true,
+   "source_labels": {
+    "wadifapublic": "De garde / Ouverte"
+   },
+   "source_ends": {
+    "wadifapublic": "2026-12-13T09:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "settat-oued-eddahab",
+   "start": "2026-12-12T11:52:00Z",
+   "end": "2026-12-13T09:00:00Z",
+   "kind": "24h",
+   "confidence": "single",
+   "sources": [
+    "wadifapublic"
+   ],
+   "start_assumed": false,
+   "end_assumed": true,
+   "source_labels": {
+    "wadifapublic": "De garde / Ouverte"
+   },
+   "source_ends": {
+    "wadifapublic": "2026-12-13T09:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "sidi-bennour-essalam",
+   "start": "2026-12-11T09:00:00Z",
+   "end": "2026-12-12T09:00:00Z",
+   "kind": "24h",
+   "confidence": "single",
+   "sources": [
+    "sahha"
+   ],
+   "start_assumed": false,
+   "end_assumed": false,
+   "source_labels": {
+    "sahha": "24h/24"
+   },
+   "source_ends": {
+    "sahha": "2026-12-12T09:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "sidi-kacem-a-ryad",
+   "start": "2026-12-11T09:00:00Z",
+   "end": "2026-12-12T09:00:00Z",
+   "kind": "24h",
+   "confidence": "single",
+   "sources": [
+    "sahha"
+   ],
+   "start_assumed": false,
+   "end_assumed": false,
+   "source_labels": {
+    "sahha": "24h/24"
+   },
+   "source_ends": {
+    "sahha": "2026-12-12T09:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "sidi-kacem-saad",
+   "start": "2026-12-11T09:00:00Z",
+   "end": "2026-12-12T09:00:00Z",
+   "kind": "24h",
+   "confidence": "single",
+   "sources": [
+    "sahha"
+   ],
+   "start_assumed": false,
+   "end_assumed": false,
+   "source_labels": {
+    "sahha": "24h/24"
+   },
+   "source_ends": {
+    "sahha": "2026-12-12T09:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "sidi-slimane-al-azhar",
+   "start": "2026-12-11T11:00:00Z",
+   "end": "2026-12-12T11:00:00Z",
+   "kind": "24h",
+   "confidence": "single",
+   "sources": [
+    "sahha"
+   ],
+   "start_assumed": false,
+   "end_assumed": false,
+   "source_labels": {
+    "sahha": "24h/24"
+   },
+   "source_ends": {
+    "sahha": "2026-12-12T11:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "souk-el-arba-du-gharb-elmajd",
+   "start": "2026-12-11T09:00:00Z",
+   "end": "2026-12-11T21:00:00Z",
+   "kind": "day",
+   "confidence": "single",
+   "sources": [
+    "sahha"
+   ],
+   "start_assumed": false,
+   "end_assumed": false,
+   "source_labels": {
+    "sahha": "jusqu'à 21:00"
+   },
+   "source_ends": {
+    "sahha": "2026-12-11T21:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "tahla-tahla",
+   "start": "2026-12-11T09:00:00Z",
+   "end": "2026-12-12T09:00:00Z",
+   "kind": "24h",
+   "confidence": "single",
+   "sources": [
+    "sahha"
+   ],
+   "start_assumed": false,
+   "end_assumed": false,
+   "source_labels": {
+    "sahha": "24h/24"
+   },
+   "source_ends": {
+    "sahha": "2026-12-12T09:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "tamesna-mers-el-kheir",
+   "start": "2026-12-11T09:00:00Z",
+   "end": "2026-12-12T09:00:00Z",
+   "kind": "24h",
+   "confidence": "single",
+   "sources": [
+    "sahha"
+   ],
+   "start_assumed": false,
+   "end_assumed": false,
+   "source_labels": {
+    "sahha": "24h/24"
+   },
+   "source_ends": {
+    "sahha": "2026-12-12T09:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "tamesna-sonia",
+   "start": "2026-12-11T09:00:00Z",
+   "end": "2026-12-12T09:00:00Z",
+   "kind": "24h",
+   "confidence": "single",
+   "sources": [
+    "sahha"
+   ],
+   "start_assumed": false,
+   "end_assumed": false,
+   "source_labels": {
+    "sahha": "24h/24"
+   },
+   "source_ends": {
+    "sahha": "2026-12-12T09:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "tan-tan-alfath",
+   "start": "2026-12-11T09:00:00Z",
+   "end": "2026-12-12T09:00:00Z",
+   "kind": "24h",
+   "confidence": "single",
+   "sources": [
+    "sahha"
+   ],
+   "start_assumed": false,
+   "end_assumed": false,
+   "source_labels": {
+    "sahha": "24h/24"
+   },
+   "source_ends": {
+    "sahha": "2026-12-12T09:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "tan-tan-chaab",
+   "start": "2026-12-11T09:00:00Z",
+   "end": "2026-12-12T09:00:00Z",
+   "kind": "24h",
+   "confidence": "single",
+   "sources": [
+    "sahha"
+   ],
+   "start_assumed": false,
+   "end_assumed": false,
+   "source_labels": {
+    "sahha": "24h/24"
+   },
+   "source_ends": {
+    "sahha": "2026-12-12T09:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "tan-tan-tiguiria",
+   "start": "2026-12-11T09:00:00Z",
+   "end": "2026-12-12T09:00:00Z",
+   "kind": "24h",
+   "confidence": "single",
+   "sources": [
+    "sahha"
+   ],
+   "start_assumed": false,
+   "end_assumed": false,
+   "source_labels": {
+    "sahha": "24h/24"
+   },
+   "source_ends": {
+    "sahha": "2026-12-12T09:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "tanger-111",
+   "start": "2026-12-11T09:00:00Z",
+   "end": "2026-12-12T09:00:00Z",
+   "kind": "24h",
+   "confidence": "single",
+   "sources": [
+    "sahha"
+   ],
+   "start_assumed": false,
+   "end_assumed": false,
+   "source_labels": {
+    "sahha": "24h/24"
+   },
+   "source_ends": {
+    "sahha": "2026-12-12T09:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "tanger-alfath",
+   "start": "2026-12-11T09:00:00Z",
+   "end": "2026-12-12T09:00:00Z",
+   "kind": "24h",
+   "confidence": "single",
+   "sources": [
+    "sahha"
+   ],
+   "start_assumed": false,
+   "end_assumed": false,
+   "source_labels": {
+    "sahha": "24h/24"
+   },
+   "source_ends": {
+    "sahha": "2026-12-12T09:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "tanger-bentaieb",
+   "start": "2026-12-11T09:00:00Z",
+   "end": "2026-12-12T09:00:00Z",
+   "kind": "24h",
+   "confidence": "single",
+   "sources": [
+    "sahha"
+   ],
+   "start_assumed": false,
+   "end_assumed": false,
+   "source_labels": {
+    "sahha": "24h/24"
+   },
+   "source_ends": {
+    "sahha": "2026-12-12T09:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "tanger-bismillah",
+   "start": "2026-12-12T11:52:00Z",
+   "end": "2026-12-13T09:00:00Z",
+   "kind": "24h",
+   "confidence": "single",
+   "sources": [
+    "wadifapublic"
+   ],
+   "start_assumed": false,
+   "end_assumed": true,
+   "source_labels": {
+    "wadifapublic": "De garde / Ouverte"
+   },
+   "source_ends": {
+    "wadifapublic": "2026-12-13T09:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "tanger-el-ghandouri",
+   "start": "2026-12-12T11:52:00Z",
+   "end": "2026-12-13T09:00:00Z",
+   "kind": "24h",
+   "confidence": "single",
+   "sources": [
+    "wadifapublic"
+   ],
+   "start_assumed": false,
+   "end_assumed": true,
+   "source_labels": {
+    "wadifapublic": "De garde / Ouverte"
+   },
+   "source_ends": {
+    "wadifapublic": "2026-12-13T09:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "tanger-fahs",
+   "start": "2026-12-11T09:00:00Z",
+   "end": "2026-12-12T09:00:00Z",
+   "kind": "24h",
+   "confidence": "single",
+   "sources": [
+    "sahha"
+   ],
+   "start_assumed": false,
+   "end_assumed": false,
+   "source_labels": {
+    "sahha": "24h/24"
+   },
+   "source_ends": {
+    "sahha": "2026-12-12T09:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "tanger-ghailane",
+   "start": "2026-12-12T11:52:00Z",
+   "end": "2026-12-13T09:00:00Z",
+   "kind": "24h",
+   "confidence": "single",
+   "sources": [
+    "wadifapublic"
+   ],
+   "start_assumed": false,
+   "end_assumed": true,
+   "source_labels": {
+    "wadifapublic": "De garde / Ouverte"
+   },
+   "source_ends": {
+    "wadifapublic": "2026-12-13T09:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "tanger-grande-souani",
+   "start": "2026-12-12T11:52:00Z",
+   "end": "2026-12-13T09:00:00Z",
+   "kind": "24h",
+   "confidence": "single",
+   "sources": [
+    "wadifapublic"
+   ],
+   "start_assumed": false,
+   "end_assumed": true,
+   "source_labels": {
+    "wadifapublic": "De garde / Ouverte"
+   },
+   "source_ends": {
+    "wadifapublic": "2026-12-13T09:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "tanger-haoumat-zaidi",
+   "start": "2026-12-12T11:52:00Z",
+   "end": "2026-12-13T09:00:00Z",
+   "kind": "24h",
+   "confidence": "single",
+   "sources": [
+    "wadifapublic"
+   ],
+   "start_assumed": false,
+   "end_assumed": true,
+   "source_labels": {
+    "wadifapublic": "De garde / Ouverte"
+   },
+   "source_ends": {
+    "wadifapublic": "2026-12-13T09:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "tanger-omar-ibn-khattab",
+   "start": "2026-12-12T11:52:00Z",
+   "end": "2026-12-13T09:00:00Z",
+   "kind": "24h",
+   "confidence": "single",
+   "sources": [
+    "wadifapublic"
+   ],
+   "start_assumed": false,
+   "end_assumed": true,
+   "source_labels": {
+    "wadifapublic": "De garde / Ouverte"
+   },
+   "source_ends": {
+    "wadifapublic": "2026-12-13T09:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "tanger-radi",
+   "start": "2026-12-11T09:00:00Z",
+   "end": "2026-12-12T09:00:00Z",
+   "kind": "24h",
+   "confidence": "single",
+   "sources": [
+    "sahha"
+   ],
+   "start_assumed": false,
+   "end_assumed": false,
+   "source_labels": {
+    "sahha": "24h/24"
+   },
+   "source_ends": {
+    "sahha": "2026-12-12T09:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "tanger-riad-habiba",
+   "start": "2026-12-12T11:52:00Z",
+   "end": "2026-12-13T09:00:00Z",
+   "kind": "24h",
+   "confidence": "single",
+   "sources": [
+    "wadifapublic"
+   ],
+   "start_assumed": false,
+   "end_assumed": true,
+   "source_labels": {
+    "wadifapublic": "De garde / Ouverte"
+   },
+   "source_ends": {
+    "wadifapublic": "2026-12-13T09:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "tanger-salmoun",
+   "start": "2026-12-12T11:52:00Z",
+   "end": "2026-12-13T09:00:00Z",
+   "kind": "24h",
+   "confidence": "single",
+   "sources": [
+    "wadifapublic"
+   ],
+   "start_assumed": false,
+   "end_assumed": true,
+   "source_labels": {
+    "wadifapublic": "De garde / Ouverte"
+   },
+   "source_ends": {
+    "wadifapublic": "2026-12-13T09:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "taourirt-almahatta",
+   "start": "2026-12-11T09:00:00Z",
+   "end": "2026-12-12T09:00:00Z",
+   "kind": "24h",
+   "confidence": "single",
+   "sources": [
+    "sahha"
+   ],
+   "start_assumed": false,
+   "end_assumed": false,
+   "source_labels": {
+    "sahha": "24h/24"
+   },
+   "source_ends": {
+    "sahha": "2026-12-12T09:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "taourirt-moustaoussaf-al-halfa",
+   "start": "2026-12-11T09:00:00Z",
+   "end": "2026-12-12T09:00:00Z",
+   "kind": "24h",
+   "confidence": "single",
+   "sources": [
+    "sahha"
+   ],
+   "start_assumed": false,
+   "end_assumed": false,
+   "source_labels": {
+    "sahha": "24h/24"
+   },
+   "source_ends": {
+    "sahha": "2026-12-12T09:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "taourirt-sante",
+   "start": "2026-12-11T09:00:00Z",
+   "end": "2026-12-12T09:00:00Z",
+   "kind": "24h",
+   "confidence": "single",
+   "sources": [
+    "sahha"
+   ],
+   "start_assumed": false,
+   "end_assumed": false,
+   "source_labels": {
+    "sahha": "24h/24"
+   },
+   "source_ends": {
+    "sahha": "2026-12-12T09:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "taza-al-mountazah",
+   "start": "2026-12-11T09:00:00Z",
+   "end": "2026-12-12T09:00:00Z",
+   "kind": "24h",
+   "confidence": "single",
+   "sources": [
+    "sahha"
+   ],
+   "start_assumed": false,
+   "end_assumed": false,
+   "source_labels": {
+    "sahha": "24h/24"
+   },
+   "source_ends": {
+    "sahha": "2026-12-12T09:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "taza-almourabitine",
+   "start": "2026-12-11T09:00:00Z",
+   "end": "2026-12-12T09:00:00Z",
+   "kind": "24h",
+   "confidence": "single",
+   "sources": [
+    "sahha"
+   ],
+   "start_assumed": false,
+   "end_assumed": false,
+   "source_labels": {
+    "sahha": "24h/24"
+   },
+   "source_ends": {
+    "sahha": "2026-12-12T09:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "taza-friouato",
+   "start": "2026-12-11T09:00:00Z",
+   "end": "2026-12-12T09:00:00Z",
+   "kind": "24h",
+   "confidence": "single",
+   "sources": [
+    "sahha"
+   ],
+   "start_assumed": false,
+   "end_assumed": false,
+   "source_labels": {
+    "sahha": "24h/24"
+   },
+   "source_ends": {
+    "sahha": "2026-12-12T09:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "taza-ibn-rochd",
+   "start": "2026-12-11T09:00:00Z",
+   "end": "2026-12-12T09:00:00Z",
+   "kind": "24h",
+   "confidence": "single",
+   "sources": [
+    "sahha"
+   ],
+   "start_assumed": false,
+   "end_assumed": false,
+   "source_labels": {
+    "sahha": "24h/24"
+   },
+   "source_ends": {
+    "sahha": "2026-12-12T09:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "temara-al-yousr",
+   "start": "2026-12-12T09:00:00Z",
+   "end": "2026-12-14T00:00:00Z",
+   "kind": "24h",
+   "confidence": "single",
+   "sources": [
+    "guidepharmacies"
+   ],
+   "start_assumed": true,
+   "end_assumed": false,
+   "source_labels": {
+    "guidepharmacies": "El Massira (9h à 00h00)"
+   },
+   "source_ends": {
+    "guidepharmacies": "2026-12-14T00:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "temara-ben-cheikh",
+   "start": "2026-12-12T11:52:00Z",
+   "end": "2026-12-13T09:00:00Z",
+   "kind": "24h",
+   "confidence": "single",
+   "sources": [
+    "wadifapublic"
+   ],
+   "start_assumed": false,
+   "end_assumed": true,
+   "source_labels": {
+    "wadifapublic": "De garde / Ouverte"
+   },
+   "source_ends": {
+    "wadifapublic": "2026-12-13T09:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "temara-el-guich",
+   "start": "2026-12-12T09:00:00Z",
+   "end": "2026-12-12T23:00:00Z",
+   "kind": "day",
+   "confidence": "single",
+   "sources": [
+    "guidepharmacies"
+   ],
+   "start_assumed": true,
+   "end_assumed": true,
+   "source_labels": {
+    "guidepharmacies": "El Guich Oudaya Guich Loudaya, Témara, Pachalik de Témara, Préfecture de Skhirate-Témara, Rabat-Salé-Kénitra, 10023, Maroc"
+   },
+   "source_ends": {
+    "guidepharmacies": "2026-12-12T23:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "temara-el-moumen",
+   "start": "2026-12-12T09:00:00Z",
+   "end": "2026-12-13T00:00:00Z",
+   "kind": "day",
+   "confidence": "single",
+   "sources": [
+    "guidepharmacies"
+   ],
+   "start_assumed": false,
+   "end_assumed": false,
+   "source_labels": {
+    "guidepharmacies": "Centre (9h à 00h00)"
+   },
+   "source_ends": {
+    "guidepharmacies": "2026-12-13T00:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "temara-harhoura-essaada",
+   "start": "2026-12-12T11:52:00Z",
+   "end": "2026-12-13T09:00:00Z",
+   "kind": "24h",
+   "confidence": "single",
+   "sources": [
+    "wadifapublic"
+   ],
+   "start_assumed": false,
+   "end_assumed": true,
+   "source_labels": {
+    "wadifapublic": "De garde / Ouverte"
+   },
+   "source_ends": {
+    "wadifapublic": "2026-12-13T09:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "temara-l-olivier",
+   "start": "2026-12-12T09:00:00Z",
+   "end": "2026-12-13T00:00:00Z",
+   "kind": "day",
+   "confidence": "single",
+   "sources": [
+    "guidepharmacies"
+   ],
+   "start_assumed": false,
+   "end_assumed": false,
+   "source_labels": {
+    "guidepharmacies": "Oulad Mtaâ (9h00 à 00h00)"
+   },
+   "source_ends": {
+    "guidepharmacies": "2026-12-13T00:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "temara-paix",
+   "start": "2026-12-12T09:00:00Z",
+   "end": "2026-12-13T00:00:00Z",
+   "kind": "day",
+   "confidence": "single",
+   "sources": [
+    "guidepharmacies"
+   ],
+   "start_assumed": false,
+   "end_assumed": false,
+   "source_labels": {
+    "guidepharmacies": "Centre (9h à 00h00)"
+   },
+   "source_ends": {
+    "guidepharmacies": "2026-12-13T00:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "temara-zamzam",
+   "start": "2026-12-12T09:00:00Z",
+   "end": "2026-12-14T00:00:00Z",
+   "kind": "24h",
+   "confidence": "single",
+   "sources": [
+    "guidepharmacies"
+   ],
+   "start_assumed": true,
+   "end_assumed": false,
+   "source_labels": {
+    "guidepharmacies": "Centre (Al Wifak) (9h à 00h00)"
+   },
+   "source_ends": {
+    "guidepharmacies": "2026-12-14T00:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "tetouan-atlas",
+   "start": "2026-12-11T09:00:00Z",
+   "end": "2026-12-15T09:00:00Z",
+   "kind": "24h",
+   "confidence": "single",
+   "sources": [
+    "sahha"
+   ],
+   "start_assumed": false,
+   "end_assumed": false,
+   "source_labels": {
+    "sahha": "24h/24"
+   },
+   "source_ends": {
+    "sahha": "2026-12-15T09:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "tetouan-chaachoo",
+   "start": "2026-12-11T09:00:00Z",
+   "end": "2026-12-13T09:00:00Z",
+   "kind": "24h",
+   "confidence": "confirmed",
+   "sources": [
+    "sahha",
+    "wadifapublic"
+   ],
+   "start_assumed": false,
+   "end_assumed": true,
+   "source_labels": {
+    "sahha": "24h/24",
+    "wadifapublic": "De garde / Ouverte"
+   },
+   "source_ends": {
+    "sahha": "2026-12-15T09:00:00Z",
+    "wadifapublic": "2026-12-13T09:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "tetouan-rif",
+   "start": "2026-12-11T09:00:00Z",
+   "end": "2026-12-15T09:00:00Z",
+   "kind": "24h",
+   "confidence": "single",
+   "sources": [
+    "sahha"
+   ],
+   "start_assumed": false,
+   "end_assumed": false,
+   "source_labels": {
+    "sahha": "24h/24"
+   },
+   "source_ends": {
+    "sahha": "2026-12-15T09:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "tetouan-touta",
+   "start": "2026-12-12T11:52:00Z",
+   "end": "2026-12-13T09:00:00Z",
+   "kind": "24h",
+   "confidence": "single",
+   "sources": [
+    "wadifapublic"
+   ],
+   "start_assumed": false,
+   "end_assumed": true,
+   "source_labels": {
+    "wadifapublic": "De garde / Ouverte"
+   },
+   "source_ends": {
+    "wadifapublic": "2026-12-13T09:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "tiflet-dalia",
+   "start": "2026-12-11T09:00:00Z",
+   "end": "2026-12-12T09:00:00Z",
+   "kind": "24h",
+   "confidence": "single",
+   "sources": [
+    "sahha"
+   ],
+   "start_assumed": false,
+   "end_assumed": false,
+   "source_labels": {
+    "sahha": "24h/24"
+   },
+   "source_ends": {
+    "sahha": "2026-12-12T09:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "tikiouine-bir-anzarane",
+   "start": "2026-12-11T09:00:00Z",
+   "end": "2026-12-12T09:00:00Z",
+   "kind": "24h",
+   "confidence": "single",
+   "sources": [
+    "sahha"
+   ],
+   "start_assumed": false,
+   "end_assumed": false,
+   "source_labels": {
+    "sahha": "24h/24"
+   },
+   "source_ends": {
+    "sahha": "2026-12-12T09:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "tinghir-assiha",
+   "start": "2026-12-11T09:00:00Z",
+   "end": "2026-12-12T09:00:00Z",
+   "kind": "24h",
+   "confidence": "single",
+   "sources": [
+    "sahha"
+   ],
+   "start_assumed": false,
+   "end_assumed": false,
+   "source_labels": {
+    "sahha": "24h/24"
+   },
+   "source_ends": {
+    "sahha": "2026-12-12T09:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "tiznit-route-d-ifni",
+   "start": "2026-12-11T21:00:00Z",
+   "end": "2026-12-12T09:00:00Z",
+   "kind": "night",
+   "confidence": "single",
+   "sources": [
+    "sahha"
+   ],
+   "start_assumed": false,
+   "end_assumed": false,
+   "source_labels": {
+    "sahha": "24h/24"
+   },
+   "source_ends": {
+    "sahha": "2026-12-12T09:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "youssoufia-nejmi",
+   "start": "2026-12-11T09:00:00Z",
+   "end": "2026-12-12T09:00:00Z",
+   "kind": "24h",
+   "confidence": "single",
+   "sources": [
+    "sahha"
+   ],
+   "start_assumed": false,
+   "end_assumed": false,
+   "source_labels": {
+    "sahha": "24h/24"
+   },
+   "source_ends": {
+    "sahha": "2026-12-12T09:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "zagora-assafar",
+   "start": "2026-12-11T21:00:00Z",
+   "end": "2026-12-12T09:00:00Z",
+   "kind": "night",
+   "confidence": "single",
+   "sources": [
+    "sahha"
+   ],
+   "start_assumed": false,
+   "end_assumed": false,
+   "source_labels": {
+    "sahha": "24h/24"
+   },
+   "source_ends": {
+    "sahha": "2026-12-12T09:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "zagora-israe",
+   "start": "2026-12-11T21:00:00Z",
+   "end": "2026-12-12T09:00:00Z",
+   "kind": "night",
+   "confidence": "single",
+   "sources": [
+    "sahha"
+   ],
+   "start_assumed": false,
+   "end_assumed": false,
+   "source_labels": {
+    "sahha": "24h/24"
+   },
+   "source_ends": {
+    "sahha": "2026-12-12T09:00:00Z"
+   }
+  },
+  {
+   "pharmacy_id": "zeghanghane-essalam",
+   "start": "2026-12-11T09:00:00Z",
+   "end": "2026-12-12T09:00:00Z",
+   "kind": "24h",
+   "confidence": "single",
+   "sources": [
+    "sahha"
+   ],
+   "start_assumed": false,
+   "end_assumed": false,
+   "source_labels": {
+    "sahha": "24h/24"
+   },
+   "source_ends": {
+    "sahha": "2026-12-12T09:00:00Z"
+   }
+  }
+ ],
+ "stats": {
+  "shifts": 292,
+  "carried": 0,
+  "confirmed": 36,
+  "conflict": 9,
+  "single": 247
+ }
+}
